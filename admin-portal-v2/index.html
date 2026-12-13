@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Editorial Admin — Portal V2 Governance Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="sidebar-backdrop" id="v2Backdrop"></div>
+
+  <div class="v2-shell" id="v2AdminShell">
+    <!-- Midnight Obsidian Sidebar -->
+    <aside class="v2-sidebar" id="v2Sidebar">
+      <div class="v2-brand d-flex align-items-center justify-content-between gap-2">
+        <div class="d-flex align-items-center gap-3 overflow-hidden">
+          <div class="v2-monogram">
+            <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+              <circle cx="32" cy="32" r="27" fill="none" stroke="rgba(251,191,36,0.6)" stroke-width="2" stroke-dasharray="3 2"/>
+              <path d="M16 39 C22 35, 28 36, 32 40 C36 36, 42 35, 48 39 L48 47 C42 43, 36 44, 32 48 C28 44, 22 43, 16 47 Z" fill="#FFFFFF"/>
+              <path d="M32 13 L34.8 21.5 L43.5 21.5 L36.4 26.5 L39 35 L32 29.8 L25 35 L27.6 26.5 L20.5 21.5 L29.2 21.5 Z" fill="#FBBF24"/>
+            </svg>
+          </div>
+          <div class="overflow-hidden brand-text">
+            <div class="fw-bold text-white text-truncate">Royal Editorial CMS</div>
+            <div class="small text-warning" style="font-size:11px;">Portal V2 Governance Studio</div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm text-white-50 p-1 d-none d-lg-inline-flex brand-text" id="v2CollapseInner" title="Collapse sidebar">
+          <i class="bi bi-chevron-double-left"></i>
+        </button>
+      </div>
+
+      <div class="v2-nav">
+        <button type="button" class="v2-nav-btn-group" data-bs-toggle="collapse" data-bs-target="#v2NavGrp1" aria-expanded="true">
+          <span>Editorial Command</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v2NavGrp1">
+          <button type="button" class="v2-nav-btn active" data-view="studio" title="Analytics Studio">
+            <span class="nav-label"><i class="bi bi-bar-chart-steps me-2"></i><span class="nav-text">Analytics Studio</span></span>
+          </button>
+          <button type="button" class="v2-nav-btn" data-view="cms" title="Hero & Leadership CMS">
+            <span class="nav-label"><i class="bi bi-layout-text-window-reverse me-2"></i><span class="nav-text">Hero &amp; Leadership CMS</span></span>
+          </button>
+          <button type="button" class="v2-nav-btn" data-view="notices" title="Notices & Broadcast Wire">
+            <span class="nav-label"><i class="bi bi-broadcast me-2"></i><span class="nav-text">Notices &amp; Broadcast Wire</span></span>
+          </button>
+        </div>
+
+        <button type="button" class="v2-nav-btn-group" data-bs-toggle="collapse" data-bs-target="#v2NavGrp2" aria-expanded="true">
+          <span>Academic &amp; Directory</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v2NavGrp2">
+          <button type="button" class="v2-nav-btn" data-view="results" title="Result Lookup Publisher">
+            <span class="nav-label"><i class="bi bi-award-fill me-2"></i><span class="nav-text">Result Lookup Publisher</span></span>
+          </button>
+          <button type="button" class="v2-nav-btn" data-view="directory" title="Board & Faculty">
+            <span class="nav-label"><i class="bi bi-people-fill me-2"></i><span class="nav-text">Board &amp; Faculty</span></span>
+          </button>
+          <button type="button" class="v2-nav-btn" data-view="grs" title="RTI & GRS Desk">
+            <span class="nav-label"><i class="bi bi-shield-lock-fill me-2"></i><span class="nav-text">RTI &amp; GRS Desk</span></span>
+            <span class="badge rounded-pill bg-warning text-dark nav-badge" id="v2GrsCountBadge">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="v2-sidebar-foot">
+        <div class="sidebar-foot-full">
+          <a href="../portal-v2/index.html" class="btn btn-warning text-dark btn-sm w-100 rounded-pill fw-bold mb-2">
+            <i class="bi bi-box-arrow-up-right me-1"></i>Open Live Portal V2
+          </a>
+          <div class="d-flex justify-content-between gap-1">
+            <a href="../admin-portal-v1/index.html" class="btn btn-outline-light btn-sm flex-fill rounded-pill" style="font-size:11px;">V1 Admin</a>
+            <a href="../admin-portal-v3/index.html" class="btn btn-outline-light btn-sm flex-fill rounded-pill" style="font-size:11px;">V3 Admin</a>
+          </div>
+        </div>
+        <div class="sidebar-foot-mini">
+          <a href="../portal-v2/index.html" class="btn btn-warning text-dark btn-sm rounded-circle" title="Open Live Portal V2"><i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="v2-main">
+      <header class="v2-topbar d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn btn-light border rounded-3" id="v2MenuBtn" title="Toggle Sidebar"><i class="bi bi-layout-sidebar fs-5"></i></button>
+          <div>
+            <div class="fw-bold text-slate" id="v2ActiveInstLabel"></div>
+            <div class="small text-muted" style="font-size:11.5px;">Royal Editorial Edition · Multi-Preset Control</div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <div class="preset-pill-bar" role="group" aria-label="Preset switcher">
+            <button type="button" class="preset-btn active" data-preset="madrasa">Madrasa</button>
+            <button type="button" class="preset-btn" data-preset="school">High School</button>
+            <button type="button" class="preset-btn" data-preset="college">College</button>
+          </div>
+          <img src="../assets/images/chairman.jpg" alt="Chairman" class="avatar-ed" title="Chairman / Admin" />
+        </div>
+      </header>
+
+      <div class="p-4 flex-grow-1">
+
+        <!-- VIEW: ANALYTICS STUDIO -->
+        <section id="view-studio" class="v2-view active">
+          <!-- Gapless Swiss Ledger KPI Strip -->
+          <div class="v2-ledger-shell mb-4">
+            <div class="row g-0">
+              <div class="col-6 col-lg-3 v2-ledger-cell">
+                <div class="small text-muted fw-semibold">Enrolled Students</div>
+                <div class="fs-2 fw-bold mt-1" id="v2KpiStudents">0</div>
+                <span class="badge rounded-pill bg-light text-dark border mt-1">Active Preset</span>
+              </div>
+              <div class="col-6 col-lg-3 v2-ledger-cell accent-gold">
+                <div class="small text-muted fw-semibold">Board Pass Rate</div>
+                <div class="fs-2 fw-bold mt-1" id="v2KpiPassRate">98.2%</div>
+                <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis mt-1" id="v2KpiGpa5">GPA-5: 39</span>
+              </div>
+              <div class="col-6 col-lg-3 v2-ledger-cell accent-navy">
+                <div class="small text-muted fw-semibold">Broadcast Notices</div>
+                <div class="fs-2 fw-bold mt-1" id="v2KpiNotices">0</div>
+                <span class="badge rounded-pill bg-success-subtle text-success mt-1">Wire Live</span>
+              </div>
+              <div class="col-6 col-lg-3 v2-ledger-cell">
+                <div class="small text-muted fw-semibold">Faculty &amp; Staff</div>
+                <div class="fs-2 fw-bold mt-1" id="v2KpiStaff">0</div>
+                <span class="badge rounded-pill bg-light text-dark border mt-1">DSHE 11/11</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 mb-4">
+            <div class="col-lg-8">
+              <div class="v2-card h-100">
+                <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+                  <div class="d-flex align-items-center gap-2">
+                    <h2 class="h6 fw-bold mb-0">Class-wise Student Strength (EMIS)</h2>
+                    <span class="badge rounded-pill bg-light text-dark border font-monospace">LIVE PRESET</span>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v2ChartPanel1" aria-expanded="true" title="Collapse panel">
+                    <i class="bi bi-chevron-down"></i>
+                  </button>
+                </div>
+                <div class="collapse show p-4" id="v2ChartPanel1">
+                  <p class="small text-muted mb-3">Horizontal stacked distribution synced with Portal V2 Bento Cards</p>
+                  <div style="height:265px;"><canvas id="v2HorizontalChart"></canvas></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="v2-card h-100" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F1EA 100%);">
+                <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+                  <h2 class="h6 fw-bold mb-0">Overall Gender Ratio</h2>
+                  <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v2ChartPanel2" aria-expanded="true" title="Collapse panel">
+                    <i class="bi bi-chevron-down"></i>
+                  </button>
+                </div>
+                <div class="collapse show p-4" id="v2ChartPanel2">
+                  <p class="small text-muted mb-3">Institutional total split</p>
+                  <div style="height:265px;"><canvas id="v2DoughnutChart"></canvas></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h3 class="h6 fw-bold mb-0">Campus &amp; Labs Lookbook Assets</h3>
+            <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v2LookbookPanel" aria-expanded="true" title="Collapse lookbook">
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+          <div class="collapse show" id="v2LookbookPanel">
+            <div class="row g-3" id="v2FacilitiesGrid"></div>
+          </div>
+        </section>
+
+        <!-- VIEW: HERO & LEADERSHIP CMS -->
+        <section id="view-cms" class="v2-view">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="v2-card p-4">
+                <h2 class="h5 fw-bold mb-3">Broadsheet Hero &amp; Leadership Messages</h2>
+                <form id="v2CmsForm">
+                  <div class="mb-3"><label class="form-label small fw-bold">Institution Headline (`#instName`)</label><input id="cmsInstName" type="text" class="form-control bg-ivory" /></div>
+                  <div class="row g-2 mb-3">
+                    <div class="col-sm-6"><label class="form-label small fw-bold">Hero Eyebrow Badge</label><input id="cmsBadge" type="text" class="form-control bg-ivory" /></div>
+                    <div class="col-sm-6"><label class="form-label small fw-bold">Board Affiliation</label><input id="cmsBoard" type="text" class="form-control bg-ivory" /></div>
+                  </div>
+                  <div class="mb-3"><label class="form-label small fw-bold">Principal Message (`#heroDesc` &amp; Spotlight)</label><textarea id="cmsPrincipalQuote" rows="3" class="form-control bg-ivory"></textarea></div>
+                  <div class="mb-3"><label class="form-label small fw-bold">Chairman Message</label><textarea id="cmsChairQuote" rows="2" class="form-control bg-ivory"></textarea></div>
+                  <button type="submit" class="btn btn-royal-teal rounded-pill px-4">Save Editorial Changes</button>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="v2-dark-panel p-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">PORTAL V2 DESIGN SYSTEM</span>
+                  <h3 class="h5 fw-bold text-white mb-2">Broadsheet + Bento Architecture</h3>
+                  <p class="small text-white-50 lh-lg">Changes here map directly to the Dark Broadsheet Masthead, Overlapping Bento Stat Cards, and Sticky Leadership Spread in Portal V2.</p>
+                </div>
+                <a href="../portal-v2/index.html" class="btn btn-outline-light btn-sm rounded-pill align-self-start px-3">Preview Portal V2 →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: NOTICES & BROADCAST WIRE -->
+        <section id="view-notices" class="v2-view">
+          <div class="v2-card p-4 mb-4">
+            <h2 class="h6 fw-bold mb-3">Push New Notice to Broadcast Wire</h2>
+            <form id="v2QuickNoticeForm" class="row g-2 align-items-end">
+              <div class="col-md-5"><label class="form-label small fw-semibold">Notice Headline *</label><input id="v2NTitle" required type="text" class="form-control form-control-sm bg-ivory" placeholder="Enter circular title..." /></div>
+              <div class="col-md-3"><label class="form-label small fw-semibold">Memo No.</label><input id="v2NMemo" type="text" class="form-control form-control-sm bg-ivory" placeholder="Memo: 2026/ADM/20" /></div>
+              <div class="col-md-2"><label class="form-label small fw-semibold">Category</label><select id="v2NCat" class="form-select form-select-sm bg-ivory"><option value="admission">Admission</option><option value="exam">Exam</option><option value="stipend">Stipend</option><option value="general">General</option></select></div>
+              <div class="col-md-2"><button type="submit" class="btn btn-royal-teal btn-sm w-100 rounded-pill">Publish</button></div>
+            </form>
+          </div>
+          <div class="v2-card">
+            <div class="table-responsive">
+              <table class="table v2-table">
+                <thead><tr><th>Memo</th><th>Headline</th><th>Category</th><th>Date</th><th>Hero Wire</th><th class="text-end">Delete</th></tr></thead>
+                <tbody id="v2NoticesBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: RESULTS PUBLISHER -->
+        <section id="view-results" class="v2-view">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="v2-dark-panel p-4">
+                <h2 class="h6 fw-bold text-white mb-3"><i class="bi bi-terminal text-warning me-2"></i>Publish Digital Result</h2>
+                <form id="v2AddResultForm">
+                  <div class="mb-2"><label class="form-label small text-white-50">Roll Number *</label><input id="resRoll" required type="text" class="form-control form-control-sm" placeholder="e.g. 104" /></div>
+                  <div class="mb-2"><label class="form-label small text-white-50">Student Name *</label><input id="resName" required type="text" class="form-control form-control-sm" placeholder="Student name" /></div>
+                  <div class="mb-2"><label class="form-label small text-white-50">Class *</label><input id="resCls" required type="text" class="form-control form-control-sm" placeholder="Dakhil 10" /></div>
+                  <div class="mb-3"><label class="form-label small text-white-50">GPA *</label><input id="resGpa" required type="text" class="form-control form-control-sm" placeholder="5.00 (A+)" /></div>
+                  <button type="submit" class="btn btn-warning text-dark btn-sm w-100 rounded-pill fw-bold">Publish to Lookup Terminal</button>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-8">
+              <div class="v2-card">
+                <div class="p-3 px-4 border-bottom"><h3 class="h6 fw-bold mb-0">Published Roll Verification Records</h3></div>
+                <div class="table-responsive">
+                  <table class="table v2-table">
+                    <thead><tr><th>Roll</th><th>Student</th><th>Class</th><th>GPA</th><th>Status</th></tr></thead>
+                    <tbody id="v2ResultsBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: BOARD & FACULTY -->
+        <section id="view-directory" class="v2-view">
+          <div class="v2-card mb-4">
+            <div class="p-4 border-bottom d-flex justify-content-between align-items-center">
+              <h2 class="h6 fw-bold mb-0">Governing Body / Managing Committee</h2>
+              <span class="badge rounded-pill bg-light text-dark border">Tenure 2025–2026</span>
+            </div>
+            <div class="table-responsive">
+              <table class="table v2-table">
+                <thead><tr><th>#</th><th>Member</th><th>Role</th><th>Category</th><th class="text-end">Phone</th></tr></thead>
+                <tbody id="v2CommitteeBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="v2-card">
+            <div class="p-4 border-bottom"><h2 class="h6 fw-bold mb-0">Faculty &amp; Support Staff</h2></div>
+            <div class="table-responsive">
+              <table class="table v2-table">
+                <thead><tr><th>Educator / Staff</th><th>Designation</th><th>Index</th><th class="text-end">Phone</th></tr></thead>
+                <tbody id="v2StaffBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: RTI & GRS -->
+        <section id="view-grs" class="v2-view">
+          <div class="v2-card">
+            <div class="p-4 border-bottom d-flex justify-content-between align-items-center">
+              <h2 class="h5 fw-bold mb-0">RTI &amp; Grievance Redress Desk</h2>
+              <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis">Citizen Charter</span>
+            </div>
+            <div class="table-responsive">
+              <table class="table v2-table">
+                <thead><tr><th>Ticket</th><th>Complainant</th><th>Details</th><th>Status</th><th class="text-end">Action</th></tr></thead>
+                <tbody id="v2GrsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="v2Toast" class="toast align-items-center text-bg-dark border-0 rounded-4" role="alert">
+      <div class="d-flex">
+        <div class="toast-body small"><i class="bi bi-check-circle-fill text-warning me-2"></i><span id="v2ToastMsg"></span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

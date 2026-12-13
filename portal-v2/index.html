@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bangladesh Govt-Compliant Educational Portal — Royal Editorial Edition</title>
+
+  <!-- Google Fonts: Hind Siliguri (Bangla) + Outfit (Display) + Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Owl Carousel 2.3.4 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" rel="stylesheet" />
+
+  <!-- AOS 2.3.4 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Base Editorial Edition Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Redesigned Portal V2 Architectural Styling -->
+  <style id="portal-v2-redesign">
+    :root {
+      --ed-navy: #0B1526;
+      --ed-navy-soft: #162238;
+      --ed-teal: #0D9488;
+      --ed-teal-dark: #0F766E;
+      --ed-teal-deep: #115E59;
+      --ed-gold: #D97706;
+      --ed-gold-soft: #FEF3C7;
+      --ed-ivory: #F8F6F1;
+      --ed-linen: #EFECE3;
+      --ed-border: rgba(15, 23, 42, 0.09);
+      --ed-shadow-sm: 0 4px 14px -4px rgba(11, 21, 38, 0.06);
+      --ed-shadow-lg: 0 24px 48px -20px rgba(11, 21, 38, 0.14), 0 2px 6px rgba(11, 21, 38, 0.04);
+      --ed-pattern: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230D9488' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M30 4L37 23L56 30L37 37L30 56L23 37L4 30L23 23Z'/%3E%3Ccircle cx='30' cy='30' r='5'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    body {
+      background-color: var(--ed-ivory);
+      color: var(--ed-navy);
+      overflow-x: hidden;
+    }
+
+    /* Smooth Scrollbar & Selection */
+    ::selection {
+      background: rgba(13, 148, 136, 0.18);
+      color: var(--ed-navy);
+    }
+
+    /* 1. Sovereign Top Utility Strip */
+    .navy-top-bar {
+      background: linear-gradient(90deg, #070E1A 0%, #0E1B30 50%, #070E1A 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    .gov-dot {
+      width: 8px;
+      height: 8px;
+      background: #10B981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.28);
+      animation: govPulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes govPulse {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.28); }
+      50% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.08); }
+    }
+
+    .gold-eiin-badge {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(217, 119, 6, 0.12));
+      color: #FDE68A;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 4px 11px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .top-meta-chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #CBD5E1;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+    }
+
+    .lang-switch-navy {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 3px;
+    }
+
+    .btn-lang-navy {
+      padding: 3px 12px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-lang-navy.active {
+      background: linear-gradient(135deg, var(--ed-teal), var(--ed-teal-dark));
+      box-shadow: 0 2px 8px rgba(13, 148, 136, 0.4);
+    }
+
+    /* 2. Glassmorphic Masthead Navbar */
+    .editorial-navbar {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--ed-border) !important;
+      box-shadow: 0 4px 20px -10px rgba(11, 21, 38, 0.08);
+    }
+
+    .monogram-crest {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #0B1526 0%, #163042 100%);
+      border: 1px solid rgba(217, 119, 6, 0.35);
+      box-shadow: 0 6px 16px -4px rgba(11, 21, 38, 0.28);
+      transition: transform 0.25s ease;
+    }
+
+    .navbar-brand:hover .monogram-crest {
+      transform: rotate(-3deg) scale(1.03);
+    }
+
+    .brand-limit {
+      max-width: 240px;
+    }
+
+    .editorial-nav-links .nav-link {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #475569;
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .editorial-nav-links .nav-link::after {
+      display: none;
+    }
+
+    .editorial-nav-links .nav-link:hover {
+      color: var(--ed-navy);
+      background: rgba(15, 23, 42, 0.045);
+    }
+
+    .editorial-nav-links .nav-link.active {
+      color: var(--ed-teal-dark);
+      background: rgba(13, 148, 136, 0.11);
+      box-shadow: inset 0 0 0 1px rgba(13, 148, 136, 0.2);
+    }
+
+    .btn-royal-teal {
+      background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+      border: 0;
+      box-shadow: 0 6px 16px -6px rgba(13, 148, 136, 0.55);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-royal-teal:hover {
+      background: linear-gradient(135deg, #0F766E 0%, #115E59 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px -8px rgba(13, 148, 136, 0.65);
+    }
+
+    .btn-royal-navy {
+      background: linear-gradient(135deg, #0B1526 0%, #1E293B 100%);
+      border: 0;
+      box-shadow: 0 8px 18px -8px rgba(11, 21, 38, 0.55);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-royal-navy:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px -8px rgba(11, 21, 38, 0.65);
+    }
+
+    /* 3. Uncommon Broadsheet Masthead + Overlapping Bento Stage Hero */
+    .editorial-hero {
+      position: relative;
+      background-color: var(--ed-ivory);
+    }
+
+    .hero-broadsheet-top {
+      position: relative;
+      background-color: #081220;
+      background-image:
+        radial-gradient(circle at 88% 18%, rgba(13, 148, 136, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(217, 119, 6, 0.2) 0%, transparent 45%),
+        linear-gradient(135deg, #07101D 0%, #0D2231 55%, #0F3E3D 100%);
+      padding: 44px 0 116px;
+      overflow: hidden;
+      border-bottom: 3px solid rgba(217, 119, 6, 0.45);
+    }
+
+    .hero-broadsheet-top::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-broadsheet-top > .container-xl {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-eyebrow-pill {
+      background: rgba(13, 148, 136, 0.22);
+      color: #5EEAD4;
+      border: 1px solid rgba(94, 234, 212, 0.32);
+      font-size: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-estd-pill {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FDE68A;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      font-size: 12px;
+    }
+
+    .hero-verified-pill {
+      background: rgba(255, 255, 255, 0.07);
+      color: #E2E8F0;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    .editorial-h1 {
+      font-size: clamp(1.9rem, 3.6vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.14;
+      color: #FFFFFF;
+    }
+
+    .hero-quote-excerpt {
+      border-left: 3px solid #F59E0B;
+      padding-left: 16px;
+      color: rgba(226, 232, 240, 0.88);
+      font-size: 15.5px;
+      line-height: 1.72;
+      max-width: 62ch;
+    }
+
+    .hero-btn-gold {
+      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+      color: #0B1526;
+      border: 0;
+      box-shadow: 0 10px 24px -8px rgba(245, 158, 11, 0.55);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .hero-btn-gold:hover {
+      color: #0B1526;
+      background: linear-gradient(135deg, #FBBF24 0%, #D97706 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 14px 28px -8px rgba(245, 158, 11, 0.65);
+    }
+
+    .hero-btn-glass {
+      background: rgba(255, 255, 255, 0.09);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      transition: all 0.18s ease;
+    }
+
+    .hero-btn-glass:hover {
+      background: rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    /* Full-Width Broadcast Wire inside Dark Broadsheet */
+    .hero-ticker-card {
+      background: rgba(255, 255, 255, 0.08) !important;
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 28px -14px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-ticker-card .ticker-item {
+      color: #F8FAFC;
+    }
+
+    .hero-ticker-card .ticker-item .text-teal {
+      color: #5EEAD4 !important;
+    }
+
+    .ticker-live-badge {
+      background: linear-gradient(135deg, #EF4444, #B91C1C);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+    }
+
+    .ticker-viewport {
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+    }
+
+    /* Overlapping Asymmetric 12-Col Bento Stage */
+    .hero-bento-stage {
+      margin-top: -82px;
+      position: relative;
+      z-index: 6;
+    }
+
+    .hero-carousel-shell {
+      border-radius: 24px;
+      padding: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-lg);
+      height: 100%;
+    }
+
+    .hero-slide-v2 {
+      height: 368px;
+      border-radius: 18px;
+    }
+
+    .hero-slide-caption {
+      background: linear-gradient(180deg, rgba(11, 21, 38, 0) 35%, rgba(11, 21, 38, 0.9) 100%);
+      padding: 24px;
+    }
+
+    .bento-stat-card {
+      border-radius: 20px;
+      padding: 20px;
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-lg);
+      transition: transform 0.2s ease;
+    }
+
+    .bento-stat-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .bento-stat-gold {
+      background: linear-gradient(145deg, #FFFFFF 0%, #FFFBEB 100%);
+      border-top: 3px solid #D97706;
+    }
+
+    .bento-stat-teal {
+      background: linear-gradient(145deg, #0D9488 0%, #0F5E57 100%);
+      color: #FFFFFF;
+      border: 0;
+    }
+
+    .bento-board-card {
+      background: linear-gradient(145deg, #0B1526 0%, #15253E 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--ed-shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .bento-quick-link {
+      background: rgba(255, 255, 255, 0.08);
+      color: #E2E8F0;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: all 0.18s ease;
+    }
+
+    .bento-quick-link:hover {
+      background: var(--ed-teal);
+      border-color: var(--ed-teal);
+      color: #FFFFFF;
+    }
+
+    /* 4. KPI Executive Ribbon — Gapless Swiss Architectural Ledger */
+    .kpi-ribbon-wrap {
+      margin-top: 26px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .kpi-ledger-shell {
+      background: #FFFFFF;
+      border: 1px solid var(--ed-border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--ed-shadow-lg);
+    }
+
+    #kpiGrid {
+      counter-reset: kpi;
+    }
+
+    #kpiGrid > div {
+      counter-increment: kpi;
+      border-right: 1px solid var(--ed-border);
+      border-bottom: 1px solid var(--ed-border);
+    }
+
+    #kpiGrid > div:last-child {
+      border-right: 0;
+    }
+
+    .kpi-top-card {
+      border-radius: 0;
+      border: 0;
+      border-top: 4px solid var(--ed-teal);
+      padding: 24px 22px;
+      box-shadow: none;
+      background: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .kpi-top-card::before {
+      content: "0" counter(kpi);
+      position: absolute;
+      right: 16px;
+      bottom: 8px;
+      font-family: "Outfit", sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      line-height: 1;
+      color: rgba(15, 23, 42, 0.045);
+      pointer-events: none;
+    }
+
+    .kpi-top-card::after {
+      display: none;
+    }
+
+    .kpi-top-card:hover {
+      transform: none;
+      box-shadow: none;
+      background: #FAF8F3;
+    }
+
+    /* Section Headers */
+    .section-heading-group .eyebrow-editorial {
+      background: rgba(13, 148, 136, 0.1);
+      color: var(--ed-teal-dark);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+    }
+
+    .editorial-card {
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-sm);
+      border-radius: 22px !important;
+      background: #FFFFFF;
+    }
+
+    .shadow-editorial {
+      box-shadow: var(--ed-shadow-lg);
+    }
+
+    /* 5. Leadership Spotlight — Sticky Editorial Rail + Contrasting Diptych */
+    .leadership-spread-band {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7F4EC 100%);
+      border-top: 1px solid var(--ed-border);
+      border-bottom: 1px solid var(--ed-border);
+    }
+
+    .leader-sticky-rail {
+      position: sticky;
+      top: 92px;
+    }
+
+    .editorial-index-num {
+      font-family: "Outfit", sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      color: rgba(13, 148, 136, 0.16);
+    }
+
+    .leader-editorial-card {
+      position: relative;
+      background: #FFFFFF;
+      border: 1px solid var(--ed-border);
+      border-left: 4px solid var(--ed-teal);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--ed-shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    #leadershipCards > div:first-child .leader-editorial-card {
+      background: linear-gradient(145deg, #081220 0%, #0F2E37 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 4px solid #F59E0B;
+      color: #FFFFFF;
+    }
+
+    #leadershipCards > div:first-child .leader-editorial-card .text-slate {
+      color: #F8FAFC !important;
+    }
+
+    #leadershipCards > div:first-child .leader-editorial-card .text-muted {
+      color: rgba(203, 213, 225, 0.78) !important;
+    }
+
+    #leadershipCards > div:first-child .leader-editorial-card .badge {
+      background: rgba(245, 158, 11, 0.18) !important;
+      color: #FDE68A !important;
+      border-color: rgba(251, 191, 36, 0.35) !important;
+    }
+
+    #leadershipCards > div:first-child .leader-editorial-card .border-top {
+      border-color: rgba(255, 255, 255, 0.12) !important;
+    }
+
+    .leader-editorial-card::before {
+      content: "\201C";
+      position: absolute;
+      top: 10px;
+      right: 22px;
+      font-family: Georgia, serif;
+      font-size: 76px;
+      line-height: 1;
+      color: rgba(217, 119, 6, 0.18);
+      pointer-events: none;
+    }
+
+    .leader-editorial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--ed-shadow-lg);
+    }
+
+    /* 6. Interactive Command Console (Dark Left Monolith + Open Right Ledger) */
+    .command-console-shell {
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-lg);
+      background: #FFFFFF;
+    }
+
+    .dark-command-rail {
+      background: linear-gradient(170deg, #081220 0%, #0D2532 58%, #0E3B3B 100%);
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dark-command-rail::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      opacity: 0.75;
+      pointer-events: none;
+    }
+
+    .dark-command-rail > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .dark-command-rail #quickInfoList .text-muted {
+      color: rgba(203, 213, 225, 0.72) !important;
+    }
+
+    .dark-command-rail #quickInfoList .text-slate {
+      color: #FFFFFF !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+    }
+
+    .dark-command-rail #quickInfoList .border-bottom {
+      border-color: rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .dark-command-rail .portal-link-v2 {
+      background: rgba(255, 255, 255, 0.06);
+      color: #E2E8F0;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dark-command-rail .portal-link-v2:hover {
+      background: rgba(13, 148, 136, 0.3);
+      color: #FFFFFF;
+      border-color: rgba(94, 234, 212, 0.45);
+      transform: translateX(2px);
+    }
+
+    .dark-command-rail .portal-link-v2 .text-teal {
+      color: #5EEAD4 !important;
+    }
+
+    .rti-navy-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(251, 191, 36, 0.28) !important;
+      backdrop-filter: blur(8px);
+    }
+
+    .hub-header-bar {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FCFBF8 100%);
+    }
+
+    .hub-pills {
+      background: var(--ed-ivory);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--ed-border);
+    }
+
+    .hub-pills .nav-link {
+      padding: 7px 16px;
+      background: transparent;
+      font-size: 13px;
+      transition: all 0.2s ease;
+    }
+
+    .hub-pills .nav-link.active {
+      background: var(--ed-navy);
+      box-shadow: 0 4px 12px rgba(11, 21, 38, 0.22);
+    }
+
+    .date-chip-v2 {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #0B1526, #1E293B);
+      border-bottom: 3px solid var(--ed-teal);
+    }
+
+    .notice-row-v2 {
+      padding: 18px 24px;
+      border-left: 3px solid transparent;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .notice-row-v2:hover {
+      background: #FAF8F3;
+      border-left-color: var(--ed-teal);
+    }
+
+    /* 7. Faculty Showcase — Dark Obsidian Gallery + Arch Pedestals */
+    .teachers-obsidian-band {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, #07101D 0%, #0D2532 52%, #0E3A39 100%);
+      color: #FFFFFF;
+    }
+
+    .teachers-obsidian-band::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    .teachers-obsidian-band > .container-xl {
+      position: relative;
+      z-index: 1;
+    }
+
+    .teacher-circle-card {
+      background: #FFFFFF;
+      border: 0;
+      border-radius: 130px 130px 22px 22px;
+      padding: 28px 18px 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px -18px rgba(0, 0, 0, 0.55);
+    }
+
+    .teacher-circle-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 78px;
+      background: linear-gradient(135deg, rgba(13, 148, 136, 0.16), rgba(217, 119, 6, 0.12));
+      border-bottom: 1px dashed rgba(13, 148, 136, 0.22);
+    }
+
+    .teacher-circle-card > div {
+      position: relative;
+      z-index: 1;
+    }
+
+    .teacher-ring-img {
+      width: 102px;
+      height: 102px;
+      border: 3px solid var(--ed-teal);
+      box-shadow: 0 10px 24px -6px rgba(13, 148, 136, 0.42);
+    }
+
+    /* Support Staff — 3/9 Asymmetric Editorial Spine */
+    .staff-spine-card {
+      background: linear-gradient(155deg, #0B1526 0%, #162E3D 100%);
+      color: #FFFFFF;
+      border-radius: 22px;
+      padding: 28px 24px;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--ed-shadow-lg);
+    }
+
+    .staff-spine-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    .staff-spine-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .staff-tile-v2 {
+      border-top: 1px solid var(--ed-border);
+      border-left: 4px solid var(--ed-teal);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--ed-shadow-sm);
+      background: #FFFFFF;
+    }
+
+    .staff-tile-v2:hover {
+      border-left-color: var(--ed-gold);
+    }
+
+    /* 8. Classes Blueprint Band & Unified Split Data Studio */
+    .classes-v2-band {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(13, 148, 136, 0.08) 0%, transparent 40%),
+        linear-gradient(180deg, #F3F7F5 0%, #FAF8F3 100%);
+      border-top: 1px solid var(--ed-border) !important;
+      border-bottom: 1px solid var(--ed-border) !important;
+    }
+
+    .class-card-v2 {
+      border-radius: 20px;
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-sm);
+      padding: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .class-card-v2::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(225deg, rgba(13, 148, 136, 0.12) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .analytics-studio-shell {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-lg);
+      background: #FFFFFF;
+    }
+
+    .analytics-insight-pane {
+      background: linear-gradient(180deg, #FBF9F4 0%, #F2EEE4 100%);
+      border-left: 1px solid var(--ed-border);
+    }
+
+    /* 9. Facilities Lookbook & CTA Console */
+    .facility-card-v2 {
+      border-radius: 22px;
+      border: 1px solid var(--ed-border);
+      box-shadow: var(--ed-shadow-sm);
+    }
+
+    .facility-thumb-v2 {
+      height: 205px;
+    }
+
+    .cta-editorial {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(125deg, #07101D 0%, #0E4D48 58%, #0D9488 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 26px !important;
+    }
+
+    .cta-editorial::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .cta-editorial > .row {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* 10. Sub-Tab Architectural Header Banner & Split Modules */
+    .subtab-banner {
+      background: linear-gradient(135deg, #081220 0%, #103A40 100%);
+      border-radius: 24px;
+      padding: 28px 30px;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--ed-shadow-lg);
+      margin-bottom: 24px;
+      border-bottom: 3px solid rgba(217, 119, 6, 0.45);
+    }
+
+    .subtab-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      pointer-events: none;
+    }
+
+    .subtab-banner > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .dark-result-terminal {
+      background: linear-gradient(155deg, #081220 0%, #0E2938 100%);
+      color: #FFFFFF;
+      border-radius: 22px;
+      box-shadow: var(--ed-shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .dark-result-terminal #resultBox {
+      background: rgba(255, 255, 255, 0.07) !important;
+      border-color: rgba(255, 255, 255, 0.14) !important;
+      color: #E2E8F0 !important;
+    }
+
+    /* Inputs & Tables Polish */
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--ed-teal);
+      box-shadow: 0 0 0 0.2rem rgba(13, 148, 136, 0.16);
+      background-color: #FFFFFF;
+    }
+
+    .modern-table thead th {
+      background: #F4F1EA;
+      color: #475569;
+    }
+
+    /* Footer */
+    .editorial-footer {
+      background: linear-gradient(180deg, #08101D 0%, #040811 100%);
+      border-top: 3px solid var(--ed-teal);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .editorial-footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--ed-pattern);
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .editorial-footer > .container-xl {
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer-chip {
+      transition: all 0.18s ease;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-chip:hover {
+      background: rgba(13, 148, 136, 0.22);
+      border-color: rgba(13, 148, 136, 0.45);
+      transform: translateY(-1px);
+    }
+
+    /* Floating Demo Switcher */
+    .seller-dock > div {
+      background: rgba(11, 21, 38, 0.92) !important;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    }
+
+    @media (max-width: 991.98px) {
+      .hero-broadsheet-top {
+        padding: 32px 0 92px;
+      }
+      .hero-bento-stage {
+        margin-top: -64px;
+      }
+      .hero-slide-v2 {
+        height: 260px;
+      }
+      .leader-sticky-rail {
+        position: static;
+      }
+      .analytics-insight-pane {
+        border-left: 0;
+        border-top: 1px solid var(--ed-border);
+      }
+      #kpiGrid > div:nth-child(even) {
+        border-right: 0;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ivory text-slate">
+
+  <!-- 1. Sovereign Midnight Navy Official Government Strip -->
+  <div class="navy-top-bar text-light py-2 small no-print">
+    <div class="container-xl d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <div class="d-flex flex-wrap align-items-center gap-2 gap-md-3">
+        <span class="d-inline-flex align-items-center gap-2 fw-semibold">
+          <span class="gov-dot"></span>
+          <span id="topGovText"></span>
+        </span>
+        <span class="badge rounded-pill gold-eiin-badge font-monospace" id="topEiin"></span>
+        <span class="d-none d-md-inline-flex top-meta-chip font-monospace" id="topCode"></span>
+        <span class="d-none d-lg-inline-flex top-meta-chip font-monospace" id="topMpo"></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span class="d-none d-sm-inline text-white-50">
+          <i class="bi bi-shield-check text-warning me-1"></i>Helpline: <strong class="text-white">333 · 999 · 109</strong>
+        </span>
+        <div class="lang-switch-navy" role="group" aria-label="Language switcher">
+          <button type="button" id="btnLangBn" class="btn btn-lang-navy active" data-lang="bn">বাংলা</button>
+          <button type="button" id="btnLangEn" class="btn btn-lang-navy" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Clean Glassmorphic Editorial Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top editorial-navbar no-print">
+    <div class="container-xl py-1">
+      <a class="navbar-brand d-flex align-items-center gap-3 me-3 js-tab-trigger" href="#home" data-tab="home">
+        <div class="monogram-crest d-flex align-items-center justify-content-center">
+          <svg viewBox="0 0 64 64" width="30" height="30" aria-label="Emblem">
+            <circle cx="32" cy="32" r="28" fill="none" stroke="rgba(251,191,36,0.55)" stroke-width="1.75" stroke-dasharray="3 2"/>
+            <path d="M16 39 C22 35, 28 36, 32 40 C36 36, 42 35, 48 39 L48 47 C42 43, 36 44, 32 48 C28 44, 22 43, 16 47 Z" fill="#FFFFFF"/>
+            <path d="M32 13 L34.8 21.5 L43.5 21.5 L36.4 26.5 L39 35 L32 29.8 L25 35 L27.6 26.5 L20.5 21.5 L29.2 21.5 Z" fill="#FBBF24"/>
+          </svg>
+        </div>
+        <div class="overflow-hidden">
+          <div class="fw-bold text-slate lh-sm text-truncate brand-limit" id="instNameNav"></div>
+          <div class="text-muted small text-truncate brand-limit" id="instAddressNav"></div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto editorial-nav-links gap-1 my-2 my-lg-0">
+          <li class="nav-item"><a class="nav-link js-tab-trigger active" href="#home" data-tab="home"></a></li>
+          <li class="nav-item"><a class="nav-link js-tab-trigger" href="#about" data-tab="about"></a></li>
+          <li class="nav-item"><a class="nav-link js-tab-trigger" href="#admin" data-tab="admin"></a></li>
+          <li class="nav-item"><a class="nav-link js-tab-trigger" href="#academic" data-tab="academic"></a></li>
+          <li class="nav-item"><a class="nav-link js-tab-trigger" href="#admission" data-tab="admission"></a></li>
+          <li class="nav-item"><a class="nav-link js-tab-trigger" href="#grs" data-tab="grs"></a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 ms-lg-3 pb-2 pb-lg-0">
+          <button type="button" class="btn btn-outline-dark btn-sm rounded-pill px-3 fw-semibold" data-bs-toggle="modal" data-bs-target="#complianceModal">
+            <i class="bi bi-patch-check-fill text-teal me-1"></i><span data-t="complianceBtn">DSHE 11/11</span>
+          </button>
+          <button type="button" id="ctaAdmission" class="btn btn-royal-teal btn-sm rounded-pill px-3 fw-semibold js-tab-trigger" data-tab="admission"></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 3. Main Content -->
+  <main>
+
+    <!-- ================= TAB: HOME ================= -->
+    <section id="tab-home" class="tab-panel active">
+
+      <!-- Uncommon Broadsheet Masthead + Asymmetric Overlapping Bento Hero -->
+      <div class="editorial-hero pb-3">
+        <!-- Upper Dark Architectural Broadsheet -->
+        <div class="hero-broadsheet-top">
+          <div class="container-xl">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3" data-aos="fade-up">
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="badge rounded-pill hero-eyebrow-pill px-3 py-2 fw-bold" id="instBadge"></span>
+                <span class="badge rounded-pill hero-estd-pill px-3 py-2 fw-semibold">
+                  <i class="bi bi-award-fill text-warning me-1"></i><span id="heroEstd"></span>
+                </span>
+              </div>
+              <span class="badge rounded-pill hero-verified-pill px-3 py-2 fw-semibold">
+                <i class="bi bi-shield-fill-check text-teal me-1"></i>DSHE / EMIS Verified &amp; Compliant
+              </span>
+            </div>
+
+            <h1 class="editorial-h1 mb-4" id="instName" data-aos="fade-up" data-aos-delay="50"></h1>
+
+            <div class="row g-4 align-items-end mb-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="col-lg-7">
+                <p class="hero-quote-excerpt mb-0" id="heroDesc"></p>
+              </div>
+              <div class="col-lg-5 d-flex flex-wrap justify-content-lg-end gap-2 gap-sm-3">
+                <button type="button" id="heroBtnApply" class="btn hero-btn-gold rounded-pill px-4 py-2 fw-bold js-tab-trigger" data-tab="admission"></button>
+                <button type="button" id="heroBtnProfile" class="btn hero-btn-glass rounded-pill px-4 py-2 fw-semibold js-tab-trigger" data-tab="about"></button>
+              </div>
+            </div>
+
+            <!-- Full-Width Live Notice Broadcast Wire -->
+            <div class="hero-ticker-card p-2 px-3 rounded-pill d-flex align-items-center gap-3 overflow-hidden" data-aos="fade-up" data-aos-delay="140">
+              <span class="badge rounded-pill ticker-live-badge flex-shrink-0 px-3 py-1 fw-bold">
+                <i class="bi bi-broadcast me-1"></i><span id="tickerLabel"></span>
+              </span>
+              <div class="ticker-viewport flex-grow-1 overflow-hidden">
+                <div class="ticker-track" id="tickerTrack"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overlapping 12-Column Asymmetric Bento Media & Metric Stage -->
+        <div class="container-xl hero-bento-stage">
+          <div class="row g-4 align-items-stretch">
+            <!-- Left 8-Col Panoramic Campus Cinema -->
+            <div class="col-lg-8" data-aos="fade-up">
+              <div class="hero-carousel-shell">
+                <div id="heroOwlCarousel" class="owl-carousel owl-theme"></div>
+              </div>
+            </div>
+
+            <!-- Right 4-Col Executive Metric & Affiliation Tower -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="d-flex flex-column justify-content-between gap-3 h-100">
+                <div class="row g-3">
+                  <div class="col-6 col-lg-12">
+                    <div class="bento-stat-card bento-stat-gold d-flex align-items-center justify-content-between gap-3 h-100">
+                      <div>
+                        <div class="text-muted fw-semibold text-uppercase" style="font-size:11px;letter-spacing:0.06em;" id="floatPassLabel">Board Pass Rate</div>
+                        <div class="fs-2 fw-bold text-slate lh-sm mt-1" id="floatPassVal">98.2%</div>
+                      </div>
+                      <span class="d-inline-flex align-items-center justify-content-center rounded-4 bg-warning-subtle text-warning-emphasis flex-shrink-0" style="width:48px;height:48px;">
+                        <i class="bi bi-trophy-fill fs-4"></i>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="col-6 col-lg-12">
+                    <div class="bento-stat-card bento-stat-teal d-flex align-items-center justify-content-between gap-3 h-100">
+                      <div>
+                        <div class="text-white-50 fw-semibold text-uppercase" style="font-size:11px;letter-spacing:0.06em;" id="floatStuLabel">Enrolled Students</div>
+                        <div class="fs-2 fw-bold text-white lh-sm mt-1" id="floatStuVal">1,027</div>
+                      </div>
+                      <span class="d-inline-flex align-items-center justify-content-center rounded-4 bg-white bg-opacity-15 text-white flex-shrink-0" style="width:48px;height:48px;">
+                        <i class="bi bi-mortarboard-fill fs-4"></i>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Board Affiliation & Quick Jump Card -->
+                <div class="bento-board-card flex-grow-1 d-flex flex-column justify-content-between gap-3">
+                  <div>
+                    <div class="text-warning fw-bold text-uppercase mb-1" style="font-size:10.5px;letter-spacing:0.08em;" id="boardLabel"></div>
+                    <div class="fw-bold text-white small lh-base" id="instBoard"></div>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2 pt-2 border-top border-white border-opacity-10">
+                    <button type="button" class="btn bento-quick-link js-tab-trigger" data-tab="academic"><i class="bi bi-calendar3 me-1"></i>Routine</button>
+                    <button type="button" class="btn bento-quick-link js-tab-trigger" data-tab="admission"><i class="bi bi-search me-1"></i>Results</button>
+                    <button type="button" class="btn bento-quick-link js-tab-trigger" data-tab="grs"><i class="bi bi-shield-check me-1"></i>RTI / GRS</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Gapless Swiss Architectural KPI Ledger -->
+      <div class="container-xl kpi-ribbon-wrap pb-5">
+        <div class="kpi-ledger-shell">
+          <div class="row g-0" id="kpiGrid"></div>
+        </div>
+      </div>
+
+      <!-- 5. Leadership Spotlight — Asymmetric Sticky Editorial Spread -->
+      <div class="leadership-spread-band py-5 mb-5">
+        <div class="container-xl py-2">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-4" data-aos="fade-up">
+              <div class="leader-sticky-rail pe-lg-3">
+                <div class="editorial-index-num mb-2">01</div>
+                <span class="eyebrow-editorial bg-teal-soft text-teal px-3 py-1 rounded-pill" data-t="leadershipEyebrow">INSTITUTIONAL GOVERNANCE</span>
+                <h2 class="h2 fw-bold mt-3 mb-2 text-slate" data-t="leadershipTitle">Messages from Principal &amp; Chairman</h2>
+                <p class="small text-muted mb-4 lh-lg" data-t="leadershipSub">Committed to transparency, discipline, and modern education</p>
+                <div class="p-3 rounded-4 bg-white border d-inline-flex align-items-center gap-2 shadow-xs small">
+                  <i class="bi bi-patch-check-fill text-teal fs-5"></i>
+                  <span class="fw-semibold text-slate">Board &amp; DSHE Charter Aligned</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-8">
+              <div class="row g-4" id="leadershipCards"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Reversed Command Console: Dark Left Dossier Rail + Open Right Notice Ledger -->
+      <div class="container-xl mb-5" data-aos="fade-up">
+        <div class="command-console-shell">
+          <div class="row g-0">
+            <!-- Left 4-Col Dark Obsidian Command Rail -->
+            <aside class="col-lg-4 dark-command-rail p-4 d-flex flex-column justify-content-between gap-4">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom border-white border-opacity-10">
+                  <h3 class="h6 fw-bold mb-0 text-white"><i class="bi bi-building-check text-warning me-2"></i><span data-t="quickInfoTitle">Institution Dossier</span></h3>
+                  <span class="badge rounded-pill bg-warning text-dark font-monospace fw-bold">EMIS</span>
+                </div>
+                <div id="quickInfoList"></div>
+              </div>
+
+              <div>
+                <h3 class="h6 fw-bold mb-3 pb-2 border-bottom border-white border-opacity-10 text-white">
+                  <i class="bi bi-link-45deg text-info me-1"></i><span data-t="govtLinks">Govt. Portals</span>
+                </h3>
+                <div class="d-grid gap-2" id="govtPortalsList"></div>
+              </div>
+
+              <div class="rti-navy-card rounded-4 p-4 text-white">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <strong data-t="rtiDesk">RTI &amp; Grievance Desk</strong>
+                  <span class="badge rounded-pill bg-warning text-dark fw-bold">GRS</span>
+                </div>
+                <div id="sidebarRtiSummary" class="small text-white-50 mb-3 lh-lg"></div>
+                <button type="button" class="btn btn-warning w-100 rounded-pill fw-bold text-dark js-tab-trigger" data-tab="grs">
+                  Open RTI &amp; GRS Desk <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </aside>
+
+            <!-- Right 8-Col Interactive Notice Ledger & Quick Result Lookup -->
+            <div class="col-lg-8 bg-white">
+              <div class="p-4 border-bottom hub-header-bar d-flex flex-wrap align-items-center justify-content-between gap-3">
+                <ul class="nav nav-pills hub-pills gap-1" role="tablist">
+                  <li class="nav-item">
+                    <button type="button" class="nav-link active fw-semibold" data-bs-toggle="pill" data-bs-target="#hubNotices">
+                      <i class="bi bi-megaphone me-1"></i><span data-t="noticeTitle">Official Notice Board</span>
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button type="button" class="nav-link fw-semibold" data-bs-toggle="pill" data-bs-target="#hubQuickResult">
+                      <i class="bi bi-search me-1"></i><span data-t="quickResultTab">Quick Result Lookup</span>
+                    </button>
+                  </li>
+                </ul>
+                <div class="input-group input-group-sm search-pill-v2 bg-ivory">
+                  <span class="input-group-text bg-transparent border-0 ps-3"><i class="bi bi-search text-muted"></i></span>
+                  <input id="noticeSearch" type="text" class="form-control bg-transparent border-0 pe-3" placeholder="Filter notices..." />
+                </div>
+              </div>
+
+              <div class="tab-content">
+                <!-- Pane 1: Notices -->
+                <div class="tab-pane fade show active" id="hubNotices">
+                  <div class="px-4 py-2 bg-ivory border-bottom d-flex flex-wrap gap-2">
+                    <button type="button" class="btn btn-sm rounded-pill notice-pill active" data-cat="all" data-t="catAll">All</button>
+                    <button type="button" class="btn btn-sm rounded-pill notice-pill" data-cat="admission" data-t="catAdm">Admission</button>
+                    <button type="button" class="btn btn-sm rounded-pill notice-pill" data-cat="exam" data-t="catExam">Exam</button>
+                    <button type="button" class="btn btn-sm rounded-pill notice-pill" data-cat="stipend" data-t="catStipend">Stipend</button>
+                    <button type="button" class="btn btn-sm rounded-pill notice-pill" data-cat="general" data-t="catGen">General</button>
+                  </div>
+                  <div id="noticeList"></div>
+                </div>
+                <!-- Pane 2: Quick Result Lookup -->
+                <div class="tab-pane fade p-4 p-lg-5" id="hubQuickResult">
+                  <div class="p-4 rounded-4 dark-result-terminal">
+                    <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge rounded-pill bg-warning text-dark px-3 py-1 fw-bold"><i class="bi bi-mortarboard me-1"></i>EMIS Digital Verification</span>
+                      <span class="small text-white-50 font-monospace">101 · 102 · 103</span>
+                    </div>
+                    <p class="small text-white-50 mb-3" data-t="quickResultHint">Enter a student roll number (try sample rolls: <code>101</code>, <code>102</code>, or <code>103</code>) for instant digital result verification.</p>
+                    <div class="input-group mb-3" style="max-width:440px;">
+                      <input id="homeResultRoll" type="text" class="form-control rounded-start-pill bg-white px-3" placeholder="Enter Roll (e.g. 101)" />
+                      <button id="btnHomeResultLookup" class="btn btn-warning text-dark rounded-end-pill px-4 fw-bold" type="button">Check Result</button>
+                    </div>
+                    <div id="homeResultBox" class="p-3 rounded-4 bg-white bg-opacity-10 border border-white border-opacity-15 small text-white-50">
+                      Result preview will appear here immediately.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Faculty Showcase — Dark Obsidian Gallery + Arch Pedestals -->
+      <div class="teachers-obsidian-band py-5 mb-5">
+        <div class="container-xl py-2">
+          <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-5" data-aos="fade-up">
+            <div>
+              <span class="badge rounded-pill hero-eyebrow-pill px-3 py-1 fw-bold" data-t="homeTeachersEyebrow">ACADEMIC FACULTY</span>
+              <h2 class="h2 fw-bold mt-2 mb-1 text-white" data-t="homeTeachersTitle">Meet Our Educators</h2>
+              <p class="small text-white-50 mb-0" data-t="homeTeachersSub">Board-approved teachers shaping academic excellence</p>
+            </div>
+            <button type="button" class="btn hero-btn-glass btn-sm rounded-pill px-4 py-2 fw-semibold js-tab-trigger" data-tab="admin">
+              <span data-t="viewAllFaculty">Full Directory</span> →
+            </button>
+          </div>
+          <div class="row g-4" id="homeTeachersGrid"></div>
+        </div>
+      </div>
+
+      <!-- 8. Support Staff — 3/9 Asymmetric Editorial Spine -->
+      <div class="container-xl mb-5" data-aos="fade-up">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-3">
+            <div class="staff-spine-card d-flex flex-column justify-content-between gap-4">
+              <div>
+                <span class="badge rounded-pill bg-warning text-dark fw-bold mb-3" data-t="homeStaffEyebrow">ADMINISTRATION &amp; SUPPORT</span>
+                <h2 class="h4 fw-bold text-white mb-2" data-t="homeStaffTitle">Office &amp; Support Staff</h2>
+                <p class="small text-white-50 mb-0 lh-lg" data-t="homeStaffSub">EMIS operations, accounts, stipend coordination &amp; library desk</p>
+              </div>
+              <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-3 py-2 fw-semibold align-self-start js-tab-trigger" data-tab="admin">
+                <span data-t="viewAllStaff">All Staff</span> →
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-9">
+            <div class="row g-3" id="homeStaffGrid"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. Approved Classes & Shifts — Architectural Blueprint Grid -->
+      <div class="section-band py-5 classes-v2-band mb-5">
+        <div class="container-xl">
+          <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4 section-heading-group" data-aos="fade-up">
+            <div>
+              <span class="eyebrow-editorial" data-t="homeClassesEyebrow">ACADEMIC PROGRAMS</span>
+              <h2 class="h3 fw-bold mt-2 mb-1" data-t="homeClassesTitle">Approved Classes &amp; Shifts</h2>
+              <p class="small text-muted mb-0" data-t="homeClassesSub">Filter by shift or open any class routine instantly</p>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <div class="btn-group btn-group-sm shift-filter-group shadow-xs" role="group">
+                <button type="button" class="btn btn-shift-filter active" data-shift="all">All Shifts</button>
+                <button type="button" class="btn btn-shift-filter" data-shift="morning">Morning</button>
+                <button type="button" class="btn btn-shift-filter" data-shift="day">Day</button>
+              </div>
+              <button type="button" class="btn btn-royal-teal btn-sm rounded-pill px-3 fw-semibold js-tab-trigger" data-tab="academic">
+                <span data-t="viewRoutinesBtn">Full Stats</span> →
+              </button>
+            </div>
+          </div>
+          <div class="row g-3" id="homeClassesGrid"></div>
+        </div>
+      </div>
+
+      <!-- 10. DSHE Analytics — Unified 8/4 Split Data Studio -->
+      <div class="container-xl mb-5" data-aos="fade-up">
+        <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4 section-heading-group">
+          <div>
+            <span class="eyebrow-editorial">EMIS TRANSPARENCY</span>
+            <h2 class="h4 fw-bold mt-2 mb-0" data-t="analyticsTitle">Enrollment Distribution &amp; Gender Ratio</h2>
+          </div>
+          <button type="button" class="btn btn-sm btn-outline-dark rounded-pill px-4 fw-semibold bg-white js-tab-trigger" data-tab="academic">
+            Inspect Full Academic Report →
+          </button>
+        </div>
+        <div class="analytics-studio-shell">
+          <div class="row g-0">
+            <div class="col-lg-8 p-4 p-lg-5">
+              <div class="d-flex align-items-center justify-content-between mb-1">
+                <h3 class="h6 fw-bold mb-0" data-t="studentOverview">Class-wise Student Strength</h3>
+                <span class="badge rounded-pill bg-teal-soft text-teal font-monospace">EMIS LIVE</span>
+              </div>
+              <p class="small text-muted mb-4">Horizontal comparison of Boys &amp; Girls per approved class</p>
+              <div style="height:265px;"><canvas id="studentHorizontalChart"></canvas></div>
+            </div>
+            <div class="col-lg-4 p-4 p-lg-5 analytics-insight-pane">
+              <div class="d-flex align-items-center justify-content-between mb-1">
+                <h3 class="h6 fw-bold mb-0" data-t="genderRatioTitle">Overall Gender Ratio</h3>
+                <span class="badge rounded-pill bg-white text-slate border font-monospace">% SPLIT</span>
+              </div>
+              <p class="small text-muted mb-4">Institutional total enrollment split</p>
+              <div style="height:265px;"><canvas id="genderDoughnutChart"></canvas></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 11. Campus Facilities Lookbook Carousel -->
+      <div class="container-xl mb-5" data-aos="fade-up">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4 section-heading-group">
+          <div>
+            <span class="eyebrow-editorial">CAMPUS &amp; LABS</span>
+            <h2 class="h4 fw-bold mt-2 mb-0" data-t="facilitiesCarouselTitle">Digital Campus &amp; Facilities</h2>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-white border rounded-circle shadow-xs owl-prev-fac" style="width:40px;height:40px;" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+            <button type="button" class="btn btn-white border rounded-circle shadow-xs owl-next-fac" style="width:40px;height:40px;" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+          </div>
+        </div>
+        <div id="facilitiesOwlCarousel" class="owl-carousel owl-theme"></div>
+      </div>
+
+      <!-- 12. Admission Callout Console -->
+      <div class="container-xl pb-5" data-aos="fade-up">
+        <div class="cta-editorial p-4 p-lg-5 text-white shadow-editorial">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-7">
+              <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2 px-3 py-1" data-t="ctaBannerTag">ADMISSIONS OPEN</span>
+              <h2 class="h3 fw-bold mb-2" data-t="ctaBannerTitle">Enroll Online or Connect With Our Information Desk</h2>
+              <p class="mb-0 text-white-50 small lh-lg" data-t="ctaBannerSub">Fast digital pre-registration aligned with Ministry of Education admission rules.</p>
+            </div>
+            <div class="col-lg-5 d-flex flex-wrap justify-content-lg-end gap-2">
+              <button type="button" class="btn hero-btn-gold rounded-pill px-4 py-2 fw-bold js-tab-trigger" data-tab="admission">
+                Apply Online <i class="bi bi-arrow-right ms-1"></i>
+              </button>
+              <button type="button" class="btn hero-btn-glass rounded-pill px-4 py-2 fw-semibold js-tab-trigger" data-tab="grs">RTI / GRS Desk</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB: ABOUT & APPROVAL ================= -->
+    <section id="tab-about" class="tab-panel container-xl py-5">
+      <div class="subtab-banner d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">INSTITUTIONAL PROFILE</span>
+          <h2 class="h4 fw-bold mb-0" data-t="aboutTitle"></h2>
+        </div>
+        <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25 text-white px-3 py-2">
+          <i class="bi bi-patch-check-fill text-warning me-1"></i>DSHE &amp; Board Compliant
+        </span>
+      </div>
+
+      <div class="row g-4 mb-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="editorial-card p-2 h-100">
+            <div class="rounded-4 overflow-hidden position-relative photo-zoom-wrap js-open-gallery h-100" data-img="assets/images/campus-hero.jpg" data-caption="Main Academic Campus">
+              <img src="assets/images/campus-hero.jpg" alt="Academic Campus" class="w-100 h-100 object-fit-cover" style="min-height:280px;" />
+              <span class="badge bg-dark bg-opacity-75 position-absolute bottom-0 end-0 m-3 rounded-pill px-3 py-2"><i class="bi bi-arrows-fullscreen me-1"></i>View Photo</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 d-flex flex-column gap-3">
+          <div class="dark-result-terminal p-4">
+            <span class="badge rounded-pill hero-eyebrow-pill px-3 py-1 mb-2 fw-bold">HERITAGE &amp; OVERVIEW</span>
+            <p id="profileHistory" class="text-white-50 mb-0 fs-6 lh-lg"></p>
+          </div>
+          <div class="row g-3 flex-grow-1">
+            <div class="col-md-6">
+              <div class="p-4 rounded-4 bg-teal-soft border border-success-subtle h-100">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-teal text-white" style="width:32px;height:32px;"><i class="bi bi-eye"></i></span>
+                  <strong class="text-teal">Vision</strong>
+                </div>
+                <p id="profileVision" class="small mb-0 lh-lg text-slate"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-4 rounded-4 bg-white border shadow-xs h-100">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-slate text-white" style="width:32px;height:32px;"><i class="bi bi-bullseye"></i></span>
+                  <strong>Mission</strong>
+                </div>
+                <p id="profileMission" class="small mb-0 lh-lg text-muted"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="editorial-card overflow-hidden">
+        <div class="p-4 border-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <div>
+            <span class="eyebrow-editorial">RECOGNITION &amp; MPO</span>
+            <h2 class="h5 fw-bold mb-0 mt-1" data-t="approvalTitle"></h2>
+          </div>
+          <span class="badge rounded-pill bg-teal-soft text-teal px-3 py-2 fw-semibold"><i class="bi bi-check-circle-fill me-1"></i>DSHE Verified</span>
+        </div>
+        <div class="table-responsive">
+          <table class="table modern-table align-middle mb-0">
+            <thead>
+              <tr><th>Document / Level</th><th>Memo No.</th><th>Issue Date</th><th>Validity</th><th>Status</th></tr>
+            </thead>
+            <tbody id="approvalBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB: COMMITTEE & STAFF ================= -->
+    <section id="tab-admin" class="tab-panel container-xl py-5">
+      <div class="subtab-banner d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">GOVERNANCE &amp; FACULTY</span>
+          <h2 class="h4 fw-bold mb-0" data-t="committeeTitle"></h2>
+        </div>
+        <span id="committeeTenure" class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25 text-white px-3 py-2 fw-semibold"></span>
+      </div>
+
+      <div class="editorial-card overflow-hidden mb-4">
+        <div class="table-responsive">
+          <table class="table modern-table align-middle mb-0">
+            <thead>
+              <tr><th>#</th><th>Member</th><th>Committee Role</th><th>Category</th><th class="text-end">Contact</th></tr>
+            </thead>
+            <tbody id="committeeBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="editorial-card overflow-hidden">
+        <div class="p-4 border-bottom hub-header-bar d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div>
+            <span class="eyebrow-editorial">FACULTY &amp; PERSONNEL</span>
+            <h2 class="h5 fw-bold mb-0 mt-1" data-t="staffTitle"></h2>
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <select id="staffFilter" class="form-select form-select-sm rounded-pill w-auto bg-ivory">
+              <option value="all">All Personnel</option>
+              <option value="teacher">Teaching Staff</option>
+              <option value="staff">Non-Teaching Staff</option>
+            </select>
+            <input id="staffSearch" type="text" class="form-control form-control-sm rounded-pill bg-ivory" style="width:190px;" placeholder="Search name or subject..." />
+            <div class="btn-group btn-group-sm view-toggle-group" role="group">
+              <button type="button" class="btn btn-view-mode active" data-view="cards"><i class="bi bi-grid-fill me-1"></i>Cards</button>
+              <button type="button" class="btn btn-view-mode" data-view="table"><i class="bi bi-table me-1"></i>Table</button>
+            </div>
+          </div>
+        </div>
+        <div id="staffCardsWrap" class="p-4">
+          <div class="row g-3" id="staffGrid"></div>
+        </div>
+        <div id="staffTableWrap" class="table-responsive d-none">
+          <table class="table modern-table align-middle mb-0">
+            <thead>
+              <tr><th>Faculty / Staff</th><th>Designation</th><th>Department</th><th>Index No.</th><th class="text-end">Contact</th></tr>
+            </thead>
+            <tbody id="staffTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB: ACADEMIC & STATS ================= -->
+    <section id="tab-academic" class="tab-panel container-xl py-5">
+      <div class="subtab-banner d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">EMIS ENROLLMENT &amp; ROUTINE</span>
+          <h2 class="h4 fw-bold mb-0" data-t="studentTableTitle"></h2>
+        </div>
+        <button type="button" class="btn hero-btn-gold btn-sm rounded-pill px-4 fw-bold no-print" onclick="window.print()">
+          <i class="bi bi-printer me-1"></i>Print Report
+        </button>
+      </div>
+
+      <div class="editorial-card overflow-hidden mb-4">
+        <div class="table-responsive">
+          <table class="table modern-table align-middle mb-0">
+            <thead>
+              <tr><th>Class</th><th>Shift &amp; Sections</th><th class="text-end">Boys</th><th class="text-end">Girls</th><th class="text-end">Total</th></tr>
+            </thead>
+            <tbody id="studentBody"></tbody>
+            <tfoot id="studentFoot" class="fw-bold"></tfoot>
+          </table>
+        </div>
+      </div>
+
+      <div class="editorial-card overflow-hidden">
+        <div class="p-4 border-bottom hub-header-bar d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <div>
+            <span class="eyebrow-editorial">ACADEMIC SCHEDULE</span>
+            <h2 class="h5 fw-bold mb-0 mt-1" data-t="routineTitle"></h2>
+          </div>
+          <select id="routineClassSelect" class="form-select form-select-sm rounded-pill w-auto bg-ivory fw-semibold"></select>
+        </div>
+        <div class="table-responsive">
+          <table class="table modern-table align-middle mb-0" id="routineTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB: ADMISSION & RESULTS ================= -->
+    <section id="tab-admission" class="tab-panel container-xl py-5">
+      <div class="subtab-banner d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">ADMISSIONS &amp; BOARD RESULTS</span>
+          <h2 class="h4 fw-bold mb-0" data-t="admissionTitle"></h2>
+        </div>
+        <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25 text-white px-3 py-2">
+          <i class="bi bi-lightning-charge-fill text-warning me-1"></i>Digital Verification
+        </span>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-lg-7">
+          <div class="editorial-card h-100 overflow-hidden">
+            <div class="p-4 border-bottom hub-header-bar d-flex align-items-center justify-content-between">
+              <h2 class="h5 fw-bold mb-0" data-t="admissionTitle"></h2>
+              <span class="badge rounded-pill bg-teal-soft text-teal">Online Form</span>
+            </div>
+            <div class="p-4">
+              <form id="admissionForm">
+                <div class="row g-3 mb-3">
+                  <div class="col-sm-6">
+                    <label class="form-label small fw-semibold">Student Full Name *</label>
+                    <input required type="text" class="form-control rounded-3 bg-ivory" />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label small fw-semibold">Applying Class *</label>
+                    <select id="admClass" class="form-select rounded-3 bg-ivory"></select>
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label small fw-semibold">Guardian Name *</label>
+                    <input required type="text" class="form-control rounded-3 bg-ivory" />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label small fw-semibold">Guardian Mobile *</label>
+                    <input required type="tel" class="form-control rounded-3 bg-ivory" placeholder="017XXXXXXXX" />
+                  </div>
+                </div>
+                <button class="btn btn-royal-teal rounded-pill px-4 py-2 fw-semibold" type="submit">
+                  <i class="bi bi-send-check me-1"></i>Submit Admission Inquiry
+                </button>
+                <div id="admSuccess" class="alert alert-success mt-3 py-2 small d-none"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="dark-result-terminal h-100 overflow-hidden d-flex flex-column justify-content-between">
+            <div class="p-4 border-bottom border-white border-opacity-10 d-flex align-items-center justify-content-between">
+              <h2 class="h5 fw-bold mb-0 text-white" data-t="resultLookupTitle"></h2>
+              <span class="badge rounded-pill bg-warning text-dark font-monospace fw-bold">101 · 102 · 103</span>
+            </div>
+            <div class="p-4 flex-grow-1">
+              <div class="input-group mb-3">
+                <input id="resultRoll" type="text" class="form-control rounded-start-pill bg-white px-3" placeholder="Try Roll: 101, 102, 103" />
+                <button id="btnLookupResult" class="btn hero-btn-gold rounded-end-pill px-4 fw-bold" type="button">Search</button>
+              </div>
+              <div id="resultBox" class="p-3 rounded-4 border small">
+                Enter Roll 101, 102, or 103 to preview digital marksheet.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="editorial-card overflow-hidden">
+        <div class="p-4 border-bottom">
+          <span class="eyebrow-editorial">PERFORMANCE RECORD</span>
+          <h2 class="h5 fw-bold mb-0 mt-1" data-t="boardResultTitle"></h2>
+        </div>
+        <div class="table-responsive">
+          <table class="table modern-table align-middle mb-0">
+            <thead>
+              <tr><th>Year</th><th>Exam</th><th class="text-end">Appeared</th><th class="text-end">Passed</th><th class="text-end">GPA-5</th><th class="text-end">Pass Rate</th></tr>
+            </thead>
+            <tbody id="boardResultBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB: RTI & GRS ================= -->
+    <section id="tab-grs" class="tab-panel container-xl py-5">
+      <div class="subtab-banner d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">RIGHT TO INFORMATION &amp; REDRESS</span>
+          <h2 class="h4 fw-bold mb-0" data-t="rtiDesk">RTI &amp; Grievance Desk</h2>
+        </div>
+        <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25 text-white px-3 py-2">
+          <i class="bi bi-shield-lock text-warning me-1"></i>Citizen Charter &amp; NIS
+        </span>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-md-6">
+          <div class="editorial-card h-100 overflow-hidden" style="border-top:4px solid var(--ed-teal);">
+            <div class="p-4 border-bottom d-flex justify-content-between align-items-center">
+              <h2 class="h6 fw-bold mb-0"><i class="bi bi-info-circle-fill text-teal me-2"></i><span data-t="rtiOfficerTitle"></span></h2>
+              <span class="badge rounded-pill bg-teal-soft text-teal">RTI Act</span>
+            </div>
+            <div class="p-4 small lh-lg" id="rtiCardBody"></div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="dark-result-terminal h-100 overflow-hidden">
+            <div class="p-4 border-bottom border-white border-opacity-10 d-flex justify-content-between align-items-center">
+              <h2 class="h6 fw-bold mb-0 text-white"><i class="bi bi-chat-square-text-fill text-warning me-2"></i><span data-t="grsOfficerTitle"></span></h2>
+              <span class="badge rounded-pill bg-warning text-dark fw-bold">GRS / NIS</span>
+            </div>
+            <div class="p-4 small lh-lg text-white-50" id="grsCardBody"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="editorial-card overflow-hidden">
+        <div class="row g-0">
+          <div class="col-lg-4 dark-command-rail p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">CITIZEN CHARTER</span>
+              <h2 class="h5 fw-bold text-white mb-2" data-t="grsFormTitle"></h2>
+              <p class="small text-white-50 mb-0 lh-lg">All grievances are logged under the National Integrity Strategy (NIS) &amp; Grievance Redress System (GRS) with an instant tracking ticket.</p>
+            </div>
+            <div class="small text-white-50 pt-3 border-top border-white border-opacity-10">
+              <i class="bi bi-telephone-fill text-warning me-1"></i>National Helpline: <strong class="text-white">333 · 109 · 106</strong>
+            </div>
+          </div>
+          <div class="col-lg-8 p-4">
+            <form id="grsForm">
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label class="form-label small fw-semibold">Your Name *</label>
+                  <input required type="text" class="form-control rounded-3 bg-ivory" />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-semibold">Mobile *</label>
+                  <input required type="tel" class="form-control rounded-3 bg-ivory" />
+                </div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label small fw-semibold">Grievance / Feedback Details *</label>
+                <textarea required rows="3" class="form-control rounded-3 bg-ivory"></textarea>
+              </div>
+              <button class="btn hero-btn-gold rounded-pill px-4 py-2 fw-bold" type="submit">
+                <i class="bi bi-envelope-paper me-1"></i>Submit Grievance
+              </button>
+              <div id="grsSuccess" class="alert alert-success mt-3 py-2 small d-none"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 4. Executive Navy Footer -->
+  <footer class="editorial-footer text-light py-5">
+    <div class="container-xl">
+      <div class="row g-4 pb-4 border-bottom border-secondary-subtle">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="monogram-crest d-flex align-items-center justify-content-center" style="width:40px;height:40px;">
+              <svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true">
+                <path d="M16 39 C22 35, 28 36, 32 40 C36 36, 42 35, 48 39 L48 47 C42 43, 36 44, 32 48 C28 44, 22 43, 16 47 Z" fill="#FFFFFF"/>
+                <path d="M32 13 L34.8 21.5 L43.5 21.5 L36.4 26.5 L39 35 L32 29.8 L25 35 L27.6 26.5 L20.5 21.5 L29.2 21.5 Z" fill="#FBBF24"/>
+              </svg>
+            </div>
+            <h4 class="h6 fw-bold text-white mb-0" id="footerInstName"></h4>
+          </div>
+          <p class="small text-white-50 mb-3" id="footerAddress"></p>
+          <span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning-subtle px-3 py-2 font-monospace" id="footerMeta"></span>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 fw-bold text-white mb-3">Portal Directory</h4>
+          <div class="d-flex flex-wrap gap-2 small">
+            <a href="#home" class="footer-chip js-tab-trigger" data-tab="home">Home</a>
+            <a href="#about" class="footer-chip js-tab-trigger" data-tab="about">Approval &amp; MPO</a>
+            <a href="#admin" class="footer-chip js-tab-trigger" data-tab="admin">Committee &amp; Staff</a>
+            <a href="#academic" class="footer-chip js-tab-trigger" data-tab="academic">Student Stats</a>
+            <a href="#admission" class="footer-chip js-tab-trigger" data-tab="admission">Admission &amp; Results</a>
+            <a href="#grs" class="footer-chip js-tab-trigger" data-tab="grs">RTI &amp; GRS</a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 fw-bold text-white mb-3">Official Contact</h4>
+          <p class="small text-white-50 mb-0 lh-lg" id="footerContact"></p>
+        </div>
+      </div>
+      <div class="pt-4 d-flex flex-wrap justify-content-between align-items-center gap-2 small text-white-50">
+        <span id="footerCopy"></span>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2">333 Govt Info</span>
+          <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2">999 Emergency</span>
+          <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2">109 Helpline</span>
+          <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2">106 ACC</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Demo Switcher -->
+  <div id="sellerDemoDock" class="seller-dock no-print d-none">
+    <div class="d-flex align-items-center gap-2 bg-slate text-white px-3 py-2 rounded-pill shadow-lg">
+      <span class="small fw-semibold text-warning"><i class="bi bi-palette me-1"></i>Edition V2:</span>
+      <button type="button" class="btn btn-xs rounded-pill demo-preset-btn active" data-preset="madrasa">Madrasa</button>
+      <button type="button" class="btn btn-xs rounded-pill demo-preset-btn" data-preset="school">High School</button>
+      <button type="button" class="btn btn-xs rounded-pill demo-preset-btn" data-preset="college">College</button>
+      <button type="button" id="closeDemoDock" class="btn btn-xs text-white-50 p-0 ms-1" title="Hide demo bar"><i class="bi bi-x-lg"></i></button>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Notice Modal -->
+  <div class="modal fade" id="noticeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg overflow-hidden">
+        <div class="modal-header bg-slate text-white border-0">
+          <h5 class="modal-title fw-bold fs-6" id="modalTitle">Notice</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="modalMeta" class="small text-teal fw-semibold mb-2"></div>
+          <p id="modalBody" class="mb-0 lh-lg text-slate"></p>
+        </div>
+        <div class="modal-footer border-top bg-ivory">
+          <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">Print</button>
+          <button type="button" class="btn btn-royal-teal btn-sm rounded-pill px-3" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 DSHE Compliance Modal -->
+  <div class="modal fade" id="complianceModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-4 border-0 shadow-lg overflow-hidden">
+        <div class="modal-header bg-slate text-white">
+          <h5 class="modal-title fw-bold fs-6"><i class="bi bi-patch-check-fill text-warning me-2"></i>DSHE &amp; Bangladesh Govt. Compliance Checklist (11/11)</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="small text-muted mb-3">All 11 mandatory sections required by DSHE &amp; Bangladesh National Web Portal directives:</p>
+          <div class="row g-2" id="complianceGrid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Lightbox Modal -->
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg bg-dark text-white overflow-hidden">
+        <div class="modal-header border-secondary-subtle py-2 px-3">
+          <h6 class="modal-title fw-semibold mb-0" id="galleryModalCaption">Campus Photo</h6>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0 position-relative text-center bg-black">
+          <img id="galleryModalImg" src="" alt="Campus Preview" class="img-fluid w-100 object-fit-contain" style="max-height:72vh;" />
+          <button type="button" id="galleryPrevBtn" class="btn btn-dark btn-sm rounded-circle position-absolute top-50 start-0 translate-middle-y ms-2 opacity-75" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+          <button type="button" id="galleryNextBtn" class="btn btn-dark btn-sm rounded-circle position-absolute top-50 end-0 translate-middle-y me-2 opacity-75" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Libraries: jQuery -> Bootstrap -> Owl Carousel -> Chart.js -> AOS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

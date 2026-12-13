@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Civic EMIS Admin — Portal V1 Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="admin-shell" id="v1AdminShell">
+    <!-- Left Civic Navigation Rail -->
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div class="sidebar-brand d-flex align-items-center justify-content-between gap-2">
+        <div class="d-flex align-items-center gap-2 overflow-hidden">
+          <div class="crest-emblem">
+            <i class="bi bi-shield-fill-check text-warning fs-5"></i>
+          </div>
+          <div class="overflow-hidden brand-text">
+            <div class="fw-bold text-white text-truncate">Civic EMIS Admin</div>
+            <div class="small text-white-50" style="font-size:11px;">Root Portal V1 · EIIN 105891</div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm text-white-50 p-1 d-none d-lg-inline-flex brand-text" id="btnCollapseSidebarInner" title="Collapse sidebar">
+          <i class="bi bi-chevron-double-left"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-nav">
+        <button type="button" class="sidebar-section-btn" data-bs-toggle="collapse" data-bs-target="#v1NavGroup1" aria-expanded="true">
+          <span>Executive Cockpit</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v1NavGroup1">
+          <button type="button" class="admin-nav-btn active" data-view="overview" title="Dashboard Overview">
+            <span class="nav-label"><i class="bi bi-grid-1x2-fill me-2"></i><span class="nav-text">Dashboard Overview</span></span>
+          </button>
+          <button type="button" class="admin-nav-btn" data-view="notices" title="Notice Board">
+            <span class="nav-label"><i class="bi bi-megaphone-fill me-2"></i><span class="nav-text">Notice Board</span></span>
+          </button>
+          <button type="button" class="admin-nav-btn" data-view="classes" title="Students & Classes">
+            <span class="nav-label"><i class="bi bi-mortarboard-fill me-2"></i><span class="nav-text">Students &amp; Classes</span></span>
+          </button>
+        </div>
+
+        <button type="button" class="sidebar-section-btn" data-bs-toggle="collapse" data-bs-target="#v1NavGroup2" aria-expanded="true">
+          <span>Operations &amp; Governance</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v1NavGroup2">
+          <button type="button" class="admin-nav-btn" data-view="staff" title="Faculty & Staff">
+            <span class="nav-label"><i class="bi bi-people-fill me-2"></i><span class="nav-text">Faculty &amp; Staff</span></span>
+          </button>
+          <button type="button" class="admin-nav-btn" data-view="admissions" title="Admissions Queue">
+            <span class="nav-label"><i class="bi bi-person-plus-fill me-2"></i><span class="nav-text">Admissions Queue</span></span>
+            <span class="badge rounded-pill bg-warning text-dark nav-badge" id="badgePendingAdm">0</span>
+          </button>
+          <button type="button" class="admin-nav-btn" data-view="grs" title="RTI & GRS Desk">
+            <span class="nav-label"><i class="bi bi-chat-left-text-fill me-2"></i><span class="nav-text">RTI &amp; GRS Desk</span></span>
+            <span class="badge rounded-pill bg-danger nav-badge" id="badgeOpenTickets">0</span>
+          </button>
+        </div>
+
+        <button type="button" class="sidebar-section-btn" data-bs-toggle="collapse" data-bs-target="#v1NavGroup3" aria-expanded="true">
+          <span>DSHE Compliance</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v1NavGroup3">
+          <button type="button" class="admin-nav-btn" data-view="compliance" title="11/11 Audit & Identity">
+            <span class="nav-label"><i class="bi bi-patch-check-fill me-2"></i><span class="nav-text">11/11 Audit &amp; Identity</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-foot-full">
+          <a href="../index.html" class="btn btn-outline-light btn-sm w-100 rounded-pill mb-2">
+            <i class="bi bi-box-arrow-up-right me-1"></i>View Live Portal V1
+          </a>
+          <div class="d-flex justify-content-between gap-1">
+            <a href="../admin-portal-v2/index.html" class="btn btn-dark btn-sm flex-fill rounded-pill" style="font-size:11px;">V2 Admin</a>
+            <a href="../admin-portal-v3/index.html" class="btn btn-dark btn-sm flex-fill rounded-pill" style="font-size:11px;">V3 Admin</a>
+          </div>
+        </div>
+        <div class="sidebar-foot-mini">
+          <a href="../index.html" class="btn btn-outline-light btn-sm rounded-circle" title="View Live Portal V1"><i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="admin-main">
+      <!-- Top Bar -->
+      <header class="admin-topbar d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn btn-light border rounded-3" id="btnToggleSidebar" title="Toggle Sidebar"><i class="bi bi-layout-sidebar fs-5"></i></button>
+          <div>
+            <h1 class="h6 fw-bold mb-0">বাংলাদেশ সরকারি নির্দেশিকা — এডমিন প্যানেল (V1)</h1>
+            <div class="small text-muted" style="font-size:11.5px;">DSHE 11/11 Compliant · EMIS Operator Console</div>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <div class="search-command d-none d-sm-flex align-items-center gap-2">
+            <i class="bi bi-search text-muted"></i>
+            <input type="text" id="v1GlobalSearch" placeholder="Search notices or staff..." />
+          </div>
+          <button type="button" class="btn btn-bd btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#addNoticeModal">
+            <i class="bi bi-plus-lg me-1"></i>New Notice
+          </button>
+          <img src="../assets/images/principal.jpg" alt="Admin" class="avatar-sm" title="Principal / Admin" />
+        </div>
+      </header>
+
+      <!-- Content Views -->
+      <div class="p-4 flex-grow-1">
+
+        <!-- VIEW: OVERVIEW -->
+        <section id="view-overview" class="admin-view active">
+          <div class="row g-3 mb-4">
+            <div class="col-6 col-xl-3">
+              <div class="kpi-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="small text-muted fw-semibold">Total Students</div>
+                  <div class="fs-3 fw-bold mt-1" id="kpiTotalStudents">0</div>
+                  <span class="badge rounded-pill bg-success-subtle text-success mt-1">EMIS Synced</span>
+                </div>
+                <div class="kpi-icon-box bg-success-subtle text-success"><i class="bi bi-mortarboard-fill"></i></div>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="kpi-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="small text-muted fw-semibold">Published Notices</div>
+                  <div class="fs-3 fw-bold mt-1" id="kpiTotalNotices">0</div>
+                  <span class="badge rounded-pill bg-primary-subtle text-primary mt-1">Ticker Active</span>
+                </div>
+                <div class="kpi-icon-box bg-primary-subtle text-primary"><i class="bi bi-megaphone-fill"></i></div>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="kpi-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="small text-muted fw-semibold">Pending Admissions</div>
+                  <div class="fs-3 fw-bold mt-1" id="kpiPendingAdm">0</div>
+                  <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis mt-1">Needs Review</span>
+                </div>
+                <div class="kpi-icon-box bg-warning-subtle text-warning-emphasis"><i class="bi bi-person-check-fill"></i></div>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="kpi-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="small text-muted fw-semibold">Approved Faculty</div>
+                  <div class="fs-3 fw-bold mt-1" id="kpiStaffCount">0</div>
+                  <span class="badge rounded-pill bg-success-subtle text-success mt-1">DSHE 11/11</span>
+                </div>
+                <div class="kpi-icon-box bg-danger-subtle text-danger"><i class="bi bi-patch-check-fill"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 mb-4">
+            <div class="col-lg-8">
+              <div class="surface-card h-100">
+                <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+                  <div class="d-flex align-items-center gap-2">
+                    <h2 class="h6 fw-bold mb-0">Class-wise Student Distribution</h2>
+                    <span class="badge rounded-pill bg-success-subtle text-success">EMIS 2026</span>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v1ChartPanel1" aria-expanded="true" title="Collapse panel">
+                    <i class="bi bi-chevron-down"></i>
+                  </button>
+                </div>
+                <div class="collapse show p-4" id="v1ChartPanel1">
+                  <div style="height:260px;"><canvas id="v1EnrollmentChart"></canvas></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="surface-card h-100">
+                <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+                  <h2 class="h6 fw-bold mb-0">Boys vs Girls Ratio</h2>
+                  <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v1ChartPanel2" aria-expanded="true" title="Collapse panel">
+                    <i class="bi bi-chevron-down"></i>
+                  </button>
+                </div>
+                <div class="collapse show p-4" id="v1ChartPanel2">
+                  <div style="height:260px;"><canvas id="v1GenderChart"></canvas></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="surface-card">
+            <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+              <h2 class="h6 fw-bold mb-0">Recent Official Notices</h2>
+              <div class="d-flex align-items-center gap-2">
+                <button type="button" class="btn btn-sm btn-outline-dark rounded-pill px-3 js-switch-view" data-view="notices">Manage All</button>
+                <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v1NoticePanel" aria-expanded="true" title="Collapse panel">
+                  <i class="bi bi-chevron-down"></i>
+                </button>
+              </div>
+            </div>
+            <div class="collapse show table-responsive" id="v1NoticePanel">
+              <table class="table admin-table">
+                <thead><tr><th>Category</th><th>Title</th><th>Memo</th><th>Date</th></tr></thead>
+                <tbody id="v1RecentNotices"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: NOTICES -->
+        <section id="view-notices" class="admin-view">
+          <div class="surface-card">
+            <div class="p-4 border-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <div>
+                <h2 class="h5 fw-bold mb-0">Notice Board &amp; Ticker Manager</h2>
+                <div class="small text-muted">Publish, search, or remove official circulars</div>
+              </div>
+              <button type="button" class="btn btn-bd btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#addNoticeModal">
+                <i class="bi bi-plus-lg me-1"></i>Publish Notice
+              </button>
+            </div>
+            <div class="table-responsive">
+              <table class="table admin-table">
+                <thead><tr><th>Memo</th><th>Title</th><th>Category</th><th>Date</th><th>Status</th><th class="text-end">Action</th></tr></thead>
+                <tbody id="v1NoticeTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: CLASSES -->
+        <section id="view-classes" class="admin-view">
+          <div class="surface-card">
+            <div class="p-4 border-bottom">
+              <h2 class="h5 fw-bold mb-0">Class, Shift &amp; Seat Capacity Ledger</h2>
+            </div>
+            <div class="table-responsive">
+              <table class="table admin-table">
+                <thead><tr><th>Class</th><th>Shift</th><th class="text-end">Boys</th><th class="text-end">Girls</th><th class="text-end">Enrolled</th><th>Occupancy</th></tr></thead>
+                <tbody id="v1ClassesBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: STAFF -->
+        <section id="view-staff" class="admin-view">
+          <div class="surface-card">
+            <div class="p-4 border-bottom">
+              <h2 class="h5 fw-bold mb-0">Teachers &amp; EMIS Personnel</h2>
+            </div>
+            <div class="table-responsive">
+              <table class="table admin-table">
+                <thead><tr><th>Personnel</th><th>Designation</th><th>Index No.</th><th>MPO Status</th><th class="text-end">Contact</th></tr></thead>
+                <tbody id="v1StaffBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: ADMISSIONS -->
+        <section id="view-admissions" class="admin-view">
+          <div class="surface-card">
+            <div class="p-4 border-bottom">
+              <h2 class="h5 fw-bold mb-0">Online Admission Inquiries Queue</h2>
+            </div>
+            <div class="table-responsive">
+              <table class="table admin-table">
+                <thead><tr><th>Tracking ID</th><th>Student Name</th><th>Class</th><th>Guardian</th><th>Status</th><th class="text-end">Action</th></tr></thead>
+                <tbody id="v1AdmissionsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: GRS / RTI -->
+        <section id="view-grs" class="admin-view">
+          <div class="surface-card">
+            <div class="p-4 border-bottom">
+              <h2 class="h5 fw-bold mb-0">RTI &amp; Grievance Redress Tickets</h2>
+            </div>
+            <div class="table-responsive">
+              <table class="table admin-table">
+                <thead><tr><th>Ticket ID</th><th>Citizen</th><th>Category</th><th>Details</th><th>Status</th><th class="text-end">Action</th></tr></thead>
+                <tbody id="v1TicketsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: COMPLIANCE & SETTINGS -->
+        <section id="view-compliance" class="admin-view">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="surface-card p-4 h-100">
+                <h2 class="h6 fw-bold mb-3">DSHE 11/11 Mandatory Sections Verification</h2>
+                <div class="row g-2" id="v1ComplianceList"></div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="surface-card p-4 h-100">
+                <h2 class="h6 fw-bold mb-3">Institution Identity Config</h2>
+                <form id="v1SettingsForm">
+                  <div class="mb-2"><label class="form-label small fw-semibold">Institution Name</label><input id="setInstName" type="text" class="form-control form-control-sm" /></div>
+                  <div class="row g-2 mb-2">
+                    <div class="col-4"><label class="form-label small fw-semibold">EIIN</label><input id="setEiin" type="text" class="form-control form-control-sm font-monospace" /></div>
+                    <div class="col-4"><label class="form-label small fw-semibold">Code</label><input id="setCode" type="text" class="form-control form-control-sm font-monospace" /></div>
+                    <div class="col-4"><label class="form-label small fw-semibold">MPO</label><input id="setMpo" type="text" class="form-control form-control-sm font-monospace" /></div>
+                  </div>
+                  <div class="row g-2 mb-3">
+                    <div class="col-6"><label class="form-label small fw-semibold">Phone</label><input id="setPhone" type="text" class="form-control form-control-sm" /></div>
+                    <div class="col-6"><label class="form-label small fw-semibold">Email</label><input id="setEmail" type="email" class="form-control form-control-sm" /></div>
+                  </div>
+                  <button type="submit" class="btn btn-bd btn-sm rounded-pill px-4">Save Identity Settings</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Notice Modal -->
+  <div class="modal fade" id="addNoticeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom">
+          <h5 class="modal-title fw-bold fs-6">Publish Official Notice</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <form id="newNoticeForm">
+          <div class="modal-body">
+            <div class="mb-3"><label class="form-label small fw-semibold">Notice Title *</label><input id="nTitle" required type="text" class="form-control" placeholder="Enter headline..." /></div>
+            <div class="row g-2">
+              <div class="col-4"><label class="form-label small fw-semibold">Category</label><select id="nCat" class="form-select"><option value="admission">Admission</option><option value="exam">Exam</option><option value="stipend">Stipend</option><option value="general">General</option></select></div>
+              <div class="col-4"><label class="form-label small fw-semibold">Memo No.</label><input id="nMemo" type="text" class="form-control" placeholder="2026/NEW/01" /></div>
+              <div class="col-4"><label class="form-label small fw-semibold">Date</label><input id="nDate" type="date" class="form-control" value="2026-12-02" /></div>
+            </div>
+          </div>
+          <div class="modal-footer border-top">
+            <button type="button" class="btn btn-light btn-sm rounded-pill px-3" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-bd btn-sm rounded-pill px-4">Publish Notice</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="v1Toast" class="toast align-items-center text-bg-dark border-0 rounded-4" role="alert">
+      <div class="d-flex">
+        <div class="toast-body small"><i class="bi bi-check-circle-fill text-success me-2"></i><span id="v1ToastMsg"></span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

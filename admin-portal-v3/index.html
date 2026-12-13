@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>নূর-ই-ইলম এডমিন — Portal V3 একাডেমি কন্ট্রোল প্যানেল</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="sidebar-backdrop" id="v3Backdrop"></div>
+
+  <div class="v3-shell" id="v3AdminShell">
+    <!-- Forest Obsidian Sidebar -->
+    <aside class="v3-sidebar" id="v3Sidebar">
+      <div class="v3-brand d-flex align-items-center justify-content-between gap-2">
+        <div class="d-flex align-items-center gap-3 overflow-hidden">
+          <div class="v3-crest">
+            <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+              <circle cx="32" cy="32" r="27" fill="none" stroke="rgba(251,191,36,0.65)" stroke-width="2" stroke-dasharray="3 2"/>
+              <path d="M16 39 C22 35, 28 36, 32 40 C36 36, 42 35, 48 39 L48 47 C42 43, 36 44, 32 48 C28 44, 22 43, 16 47 Z" fill="#FFFFFF"/>
+              <path d="M32 13 L34.8 21.5 L43.5 21.5 L36.4 26.5 L39 35 L32 29.8 L25 35 L27.6 26.5 L20.5 21.5 L29.2 21.5 Z" fill="#FBBF24"/>
+            </svg>
+          </div>
+          <div class="overflow-hidden brand-text">
+            <div class="fw-bold text-white text-truncate">নূর-ই-ইলম এডমিন</div>
+            <div class="small text-warning" style="font-size:11px;">Portal V3 · EIIN 105891</div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm text-white-50 p-1 d-none d-lg-inline-flex brand-text" id="v3CollapseInner" title="সাইডবার ছোট করুন">
+          <i class="bi bi-chevron-double-left"></i>
+        </button>
+      </div>
+
+      <div class="v3-nav">
+        <button type="button" class="v3-nav-btn-group" data-bs-toggle="collapse" data-bs-target="#v3NavGrp1" aria-expanded="true">
+          <span>মূল পরিচালনা</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v3NavGrp1">
+          <button type="button" class="v3-nav-btn active" data-view="overview" title="একাডেমি ওভারভিউ">
+            <span class="nav-label"><i class="bi bi-speedometer2 me-2"></i><span class="nav-text">একাডেমি ওভারভিউ</span></span>
+          </button>
+          <button type="button" class="v3-nav-btn" data-view="notices" title="নোটিশ ও অনুষ্ঠান">
+            <span class="nav-label"><i class="bi bi-pin-angle-fill me-2"></i><span class="nav-text">নোটিশ ও অনুষ্ঠান</span></span>
+          </button>
+          <button type="button" class="v3-nav-btn" data-view="wings" title="স্তর ও আসন বিন্যাস">
+            <span class="nav-label"><i class="bi bi-diagram-3-fill me-2"></i><span class="nav-text">স্তর ও আসন বিন্যাস</span></span>
+          </button>
+        </div>
+
+        <button type="button" class="v3-nav-btn-group" data-bs-toggle="collapse" data-bs-target="#v3NavGrp2" aria-expanded="true">
+          <span>সেবা ও কন্টেন্ট</span>
+          <i class="bi bi-chevron-down group-chevron"></i>
+        </button>
+        <div class="collapse show nav-group-collapse" id="v3NavGrp2">
+          <button type="button" class="v3-nav-btn" data-view="admissions" title="ভর্তি ও ফলাফল ডেস্ক">
+            <span class="nav-label"><i class="bi bi-mortarboard-fill me-2"></i><span class="nav-text">ভর্তি ও ফলাফল ডেস্ক</span></span>
+            <span class="badge rounded-pill bg-warning text-dark nav-badge" id="v3AdmBadge">0</span>
+          </button>
+          <button type="button" class="v3-nav-btn" data-view="cms" title="হিরো, বাণী ও মতামত">
+            <span class="nav-label"><i class="bi bi-stars me-2"></i><span class="nav-text">হিরো, বাণী ও মতামত</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="v3-sidebar-foot">
+        <div class="sidebar-foot-full">
+          <a href="../portal-v3/index.html" class="btn btn-v3-gold btn-sm w-100 rounded-pill mb-2">
+            <i class="bi bi-box-arrow-up-right me-1"></i>লাইভ পোর্টাল V3 দেখুন
+          </a>
+          <div class="d-flex justify-content-between gap-1">
+            <a href="../admin-portal-v1/index.html" class="btn btn-outline-light btn-sm flex-fill rounded-pill" style="font-size:11px;">V1 Admin</a>
+            <a href="../admin-portal-v2/index.html" class="btn btn-outline-light btn-sm flex-fill rounded-pill" style="font-size:11px;">V2 Admin</a>
+          </div>
+        </div>
+        <div class="sidebar-foot-mini">
+          <a href="../portal-v3/index.html" class="btn btn-v3-gold btn-sm rounded-circle" title="লাইভ পোর্টাল V3 দেখুন"><i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="v3-main">
+      <header class="v3-topbar d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn btn-light border rounded-3" id="v3MenuBtn" title="সাইডবার ছোট/বড় করুন"><i class="bi bi-layout-sidebar fs-5"></i></button>
+          <div>
+            <h1 class="h6 fw-bold mb-0">নূরুল উলূম ডিজিটাল আলিম একাডেমি — এডমিন কন্ট্রোল</h1>
+            <div class="small text-muted" style="font-size:11.5px;">ইবতেদায়ী, দাখিল ও আলিম স্তর · ডিজিটাল ক্যাম্পাস ম্যানেজমেন্ট</div>
+          </div>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <span class="badge rounded-pill bg-success-subtle text-success px-3 py-2 fw-semibold">
+            <i class="bi bi-broadcast me-1"></i>টিকার সচল
+          </span>
+          <img src="../assets/images/principal.jpg" alt="Principal" class="avatar-v3" title="অধ্যক্ষ / এডমিন" />
+        </div>
+      </header>
+
+      <div class="p-4 flex-grow-1">
+
+        <!-- VIEW: OVERVIEW -->
+        <section id="v3-view-overview" class="v3-view active">
+          <div class="row g-3 mb-4">
+            <div class="col-6 col-xl-3">
+              <div class="v3-kpi">
+                <div class="small text-muted fw-semibold">নিয়মিত শিক্ষার্থী</div>
+                <div class="fs-2 fw-bold mt-1" id="v3KpiStudents">1,027+</div>
+                <span class="badge rounded-pill bg-success-subtle text-success mt-1">ইবতেদায়ী–আলিম</span>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="v3-kpi gold">
+                <div class="small text-muted fw-semibold">সক্রিয় নোটিশ</div>
+                <div class="fs-2 fw-bold mt-1" id="v3KpiNotices">4</div>
+                <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis mt-1">লাইভ টিকার</span>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="v3-kpi">
+                <div class="small text-muted fw-semibold">অপেক্ষমান ভর্তি আবেদন</div>
+                <div class="fs-2 fw-bold mt-1" id="v3KpiPendingAdm">2</div>
+                <span class="badge rounded-pill bg-danger-subtle text-danger mt-1">যাচাই প্রয়োজন</span>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="v3-kpi gold">
+                <div class="small text-muted fw-semibold">প্রকাশিত ফলাফল রোল</div>
+                <div class="fs-2 fw-bold mt-1" id="v3KpiResults">3</div>
+                <span class="badge rounded-pill bg-success-subtle text-success mt-1">৯৮.২% পাশের হার</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 mb-4">
+            <div class="col-lg-8">
+              <div class="v3-card h-100">
+                <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+                  <div class="d-flex align-items-center gap-2">
+                    <h2 class="h6 fw-bold mb-0">স্তরভিত্তিক শিক্ষার্থী ও আসন ধারণক্ষমতা</h2>
+                    <span class="badge rounded-pill bg-light text-dark border">২০২৬–২৭</span>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v3ChartPanel1" aria-expanded="true" title="সংকুচিত করুন">
+                    <i class="bi bi-chevron-down"></i>
+                  </button>
+                </div>
+                <div class="collapse show p-4" id="v3ChartPanel1">
+                  <div style="height:265px;"><canvas id="v3WingChart"></canvas></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="v3-card h-100">
+                <div class="p-3 px-4 border-bottom d-flex justify-content-between align-items-center">
+                  <h2 class="h6 fw-bold mb-0">একাডেমিক স্তর অনুপাত</h2>
+                  <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v3ChartPanel2" aria-expanded="true" title="সংকুচিত করুন">
+                    <i class="bi bi-chevron-down"></i>
+                  </button>
+                </div>
+                <div class="collapse show p-4" id="v3ChartPanel2">
+                  <div style="height:265px;"><canvas id="v3WingDoughnut"></canvas></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h3 class="h6 fw-bold mb-0">হিরো শোকেস স্লাইড প্রিভিউ</h3>
+            <button type="button" class="btn btn-sm btn-light border rounded-circle panel-collapse-btn" data-bs-toggle="collapse" data-bs-target="#v3HeroPreviewPanel" aria-expanded="true" title="সংকুচিত করুন">
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+          <div class="collapse show" id="v3HeroPreviewPanel">
+            <div class="row g-3" id="v3HeroSlidesGrid"></div>
+          </div>
+        </section>
+
+        <!-- VIEW: NOTICES & EVENTS -->
+        <section id="v3-view-notices" class="v3-view">
+          <div class="row g-4">
+            <div class="col-lg-8">
+              <div class="v3-card p-4 mb-4">
+                <h2 class="h6 fw-bold mb-3">নতুন অফিসিয়াল নোটিশ প্রকাশ করুন</h2>
+                <form id="v3AddNoticeForm" class="row g-2 align-items-end">
+                  <div class="col-md-5"><label class="form-label small fw-semibold">শিরোনাম *</label><input id="v3NTitle" required type="text" class="form-control form-control-sm" placeholder="নোটিশের শিরোনাম লিখুন..." /></div>
+                  <div class="col-md-3"><label class="form-label small fw-semibold">স্মারক নম্বর</label><input id="v3NMemo" type="text" class="form-control form-control-sm" placeholder="2026/ADM/22" /></div>
+                  <div class="col-md-2"><label class="form-label small fw-semibold">ধরণ</label><select id="v3NCat" class="form-select form-select-sm"><option>ভর্তি</option><option>পরীক্ষা</option><option>উপবৃত্তি</option><option>অনুষ্ঠান</option></select></div>
+                  <div class="col-md-2"><button type="submit" class="btn btn-v3-emerald btn-sm w-100 rounded-pill">প্রকাশ</button></div>
+                </form>
+              </div>
+              <div class="v3-card">
+                <div class="table-responsive">
+                  <table class="table v3-table">
+                    <thead><tr><th>স্মারক</th><th>নোটিশ শিরোনাম</th><th>ধরণ</th><th>তারিখ</th><th class="text-end">মুছুন</th></tr></thead>
+                    <tbody id="v3NoticesBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="v3-card p-4">
+                <h2 class="h6 fw-bold mb-3"><i class="bi bi-calendar-event-fill text-warning me-2"></i>আসন্ন একাডেমিক কর্মসূচি</h2>
+                <div id="v3EventsList"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: WINGS & CLASSES -->
+        <section id="v3-view-wings" class="v3-view">
+          <div class="v3-card">
+            <div class="p-4 border-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <h2 class="h5 fw-bold mb-0">স্তরভিত্তিক শ্রেণি ও আসন বিন্যাস</h2>
+              <div class="btn-group btn-group-sm" role="group">
+                <button type="button" class="btn btn-dark active js-wing-filter" data-wing="all">সকল</button>
+                <button type="button" class="btn btn-outline-dark js-wing-filter" data-wing="ebt">ইবতেদায়ী</button>
+                <button type="button" class="btn btn-outline-dark js-wing-filter" data-wing="dakhil">দাখিল</button>
+                <button type="button" class="btn btn-outline-dark js-wing-filter" data-wing="alim">আলিম</button>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="table v3-table">
+                <thead><tr><th>শ্রেণি ও স্তর</th><th>শিফট</th><th>দায়িত্বপ্রাপ্ত শিক্ষক</th><th>শিক্ষার্থী / আসন</th><th>ধারণক্ষমতা</th><th>অবস্থা</th></tr></thead>
+                <tbody id="v3WingsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: ADMISSIONS & RESULTS -->
+        <section id="v3-view-admissions" class="v3-view">
+          <div class="row g-4 mb-4">
+            <div class="col-lg-4">
+              <div class="v3-dark-terminal p-4 h-100">
+                <h2 class="h6 fw-bold text-white mb-3"><i class="bi bi-award-fill text-warning me-2"></i>নতুন ফলাফল প্রকাশ করুন</h2>
+                <form id="v3PublishRollForm">
+                  <div class="mb-2"><label class="form-label small text-white-50">রোল নম্বর *</label><input id="v3NewRoll" required type="text" class="form-control form-control-sm" placeholder="যেমন: 104" /></div>
+                  <div class="mb-2"><label class="form-label small text-white-50">শিক্ষার্থীর নাম *</label><input id="v3NewName" required type="text" class="form-control form-control-sm" placeholder="শিক্ষার্থীর নাম" /></div>
+                  <div class="mb-2"><label class="form-label small text-white-50">শ্রেণি *</label><input id="v3NewCls" required type="text" class="form-control form-control-sm" placeholder="দাখিল ১০ম (বিজ্ঞান)" /></div>
+                  <div class="mb-3"><label class="form-label small text-white-50">জিপিএ *</label><input id="v3NewGpa" required type="text" class="form-control form-control-sm" placeholder="5.00 (A+)" /></div>
+                  <button type="submit" class="btn btn-v3-gold btn-sm w-100 rounded-pill">টার্মিনালে প্রকাশ করুন</button>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-8">
+              <div class="v3-card h-100">
+                <div class="p-3 px-4 border-bottom"><h3 class="h6 fw-bold mb-0">প্রকাশিত ফলাফল তালিকা</h3></div>
+                <div class="table-responsive">
+                  <table class="table v3-table">
+                    <thead><tr><th>রোল</th><th>নাম</th><th>শ্রেণি</th><th>জিপিএ</th><th>অবস্থা</th></tr></thead>
+                    <tbody id="v3ResultsBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="v3-card">
+            <div class="p-4 border-bottom"><h2 class="h6 fw-bold mb-0">অনলাইন ভর্তি প্রাক-নিবন্ধন তালিকা</h2></div>
+            <div class="table-responsive">
+              <table class="table v3-table">
+                <thead><tr><th>ট্র্যাকিং আইডি</th><th>শিক্ষার্থী</th><th>শ্রেণি</th><th>অভিভাবক</th><th>অবস্থা</th><th class="text-end">ব্যবস্থা</th></tr></thead>
+                <tbody id="v3AdmBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: HERO, SPEECHES & TESTIMONIALS -->
+        <section id="v3-view-cms" class="v3-view">
+          <div class="v3-card p-4 mb-4">
+            <h2 class="h6 fw-bold mb-3">হিরো শিরোনাম ও নেতৃত্বের বাণী হালনাগাদ</h2>
+            <form id="v3SpeechSaveForm">
+              <div class="mb-3"><label class="form-label small fw-bold">হিরো মূল শিরোনাম</label><input type="text" class="form-control" value="কুরআন, নৈতিকতা ও আধুনিক বিজ্ঞান শিক্ষার আলোকিত বিদ্যাপীঠ" /></div>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6"><label class="form-label small fw-bold">সভাপতির বাণী</label><textarea rows="3" class="form-control">নিরাপদ ক্যাম্পাস, উপবৃত্তি বিতরণে শতভাগ স্বচ্ছতা এবং আধুনিক বিজ্ঞানাগার ও ডিজিটাল ল্যাব উন্নয়নে পরিচালনা পর্ষদ সর্বদা সচেষ্ট।</textarea></div>
+                <div class="col-md-6"><label class="form-label small fw-bold">অধ্যক্ষের বাণী</label><textarea rows="3" class="form-control">শিক্ষার্থীদের মেধা ও চরিত্র গঠনে অভিভাবক, শিক্ষক ও গভর্নিং বডির সমন্বিত প্রয়াস অব্যাহত রয়েছে।</textarea></div>
+              </div>
+              <button type="submit" class="btn btn-v3-emerald rounded-pill px-4">সংরক্ষণ করুন</button>
+            </form>
+          </div>
+
+          <h3 class="h6 fw-bold mb-3">শিক্ষার্থী ও অভিভাবক মতামত (Testimonials)</h3>
+          <div class="row g-3" id="v3TestimonialsGrid"></div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="v3Toast" class="toast align-items-center text-bg-dark border-0 rounded-4" role="alert">
+      <div class="d-flex">
+        <div class="toast-body small"><i class="bi bi-check-circle-fill text-warning me-2"></i><span id="v3ToastMsg"></span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

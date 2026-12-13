@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>নূরুল উলূম ডিজিটাল আলিম একাডেমি — আধুনিক ইসলামি ও বিজ্ঞান শিক্ষা</title>
+
+  <!-- Google Fonts: Hind Siliguri (Bangla) + Outfit + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.3 & Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Scoped Clean Professional Hero Redesign -->
+  <style id="v3-hero-redesign">
+    #home.v3-hero-stage {
+      position: relative;
+      background-color: #061512;
+      background-image:
+        radial-gradient(circle at 82% 28%, rgba(13, 148, 136, 0.28) 0%, transparent 46%),
+        radial-gradient(circle at 12% 82%, rgba(217, 119, 6, 0.16) 0%, transparent 44%),
+        linear-gradient(140deg, #05110E 0%, #09221D 52%, #0D342E 100%);
+      padding: 112px 0 64px;
+      overflow: hidden;
+    }
+
+    #home.v3-hero-stage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2310B981' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M32 4L39 25L60 32L39 39L32 60L25 39L4 32L25 25Z'/%3E%3Ccircle cx='32' cy='32' r='5'/%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    #home.v3-hero-stage > .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .v3-hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(94, 234, 212, 0.24);
+      color: #D1FAE5;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+    }
+
+    .v3-pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10B981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.22);
+    }
+
+    .v3-eiin-chip {
+      background: rgba(245, 158, 11, 0.14);
+      color: #FDE68A;
+      border: 1px solid rgba(251, 191, 36, 0.32);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .v3-hero-title {
+      font-size: clamp(2rem, 3.6vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    .v3-gold-highlight {
+      background: linear-gradient(120deg, #FDE68A 0%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .v3-hero-lead {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: rgba(226, 238, 234, 0.82);
+      max-width: 54ch;
+    }
+
+    .v3-hero-outline-btn {
+      background: rgba(255, 255, 255, 0.06);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      transition: all 0.25s ease;
+    }
+
+    .v3-hero-outline-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .v3-hero-trust-row {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 20px;
+      margin-top: 28px;
+    }
+
+    .v3-trust-val {
+      font-family: "Outfit", sans-serif;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .v3-trust-label {
+      font-size: 0.78rem;
+      color: rgba(203, 213, 225, 0.74);
+    }
+
+    /* Framed Media Showcase on Right */
+    .v3-showcase-frame {
+      position: relative;
+      padding: 12px;
+      border-radius: 26px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(12px);
+    }
+
+    #heroCarousel {
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    #heroCarousel .hero-slide {
+      height: 410px;
+      min-height: 410px;
+      max-height: 410px;
+      display: block;
+    }
+
+    #heroCarousel .hero-slide-overlay {
+      background: linear-gradient(180deg, rgba(5, 17, 14, 0.08) 38%, rgba(5, 17, 14, 0.92) 100%);
+    }
+
+    .v3-slide-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 2;
+      padding: 24px 26px;
+      color: #FFFFFF;
+    }
+
+    #heroCarousel .carousel-indicators {
+      justify-content: flex-start;
+      margin-left: 26px;
+      margin-bottom: 10px;
+    }
+
+    .v3-carousel-nav-group {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      z-index: 4;
+      display: flex;
+      gap: 8px;
+    }
+
+    .v3-frame-ctrl {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(5, 17, 14, 0.65);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(8px);
+      transition: all 0.2s ease;
+    }
+
+    .v3-frame-ctrl:hover {
+      background: #F59E0B;
+      border-color: #F59E0B;
+      color: #071A17;
+    }
+
+    .v3-top-float-badge {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      z-index: 4;
+      background: rgba(7, 26, 23, 0.82);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      color: #FFFFFF;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      backdrop-filter: blur(10px);
+    }
+
+    @media (max-width: 991.98px) {
+      #home.v3-hero-stage {
+        padding: 96px 0 44px;
+      }
+      #heroCarousel .hero-slide {
+        height: 300px;
+        min-height: 300px;
+        max-height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== 1. FIXED TRANSPARENT-TO-OBSIDIAN NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="brand-crest">
+          <svg viewBox="0 0 64 64" width="26" height="26" aria-label="Academy Emblem">
+            <circle cx="32" cy="32" r="27" fill="none" stroke="rgba(251,191,36,0.65)" stroke-width="2" stroke-dasharray="3 2"/>
+            <path d="M16 39 C22 35, 28 36, 32 40 C36 36, 42 35, 48 39 L48 47 C42 43, 36 44, 32 48 C28 44, 22 43, 16 47 Z" fill="#FFFFFF"/>
+            <path d="M32 13 L34.8 21.5 L43.5 21.5 L36.4 26.5 L39 35 L32 29.8 L25 35 L27.6 26.5 L20.5 21.5 L29.2 21.5 Z" fill="#FBBF24"/>
+          </svg>
+        </span>
+        <div>
+          <span class="fw-bold fs-5 d-block lh-1 text-white">নূর-ই-ইলম</span>
+          <small class="text-warning" style="font-size:10.5px;letter-spacing:0.04em;">EIIN: 105891 · MPO ভুক্ত</small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#home">হোম</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">পরিচিতি</a></li>
+          <li class="nav-item"><a class="nav-link" href="#speeches">বাণী</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">বিভাগ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#notices">নোটিশ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faculty">শিক্ষকমণ্ডলী</a></li>
+          <li class="nav-item"><a class="nav-link" href="#school-classes">শ্রেণি</a></li>
+          <li class="nav-item"><a class="nav-link" href="#admission-desk">ফলাফল ও ভর্তি</a></li>
+        </ul>
+        <a href="#admission-desk" class="btn btn-gold btn-sm rounded-pill px-3 py-2 ms-lg-3">
+          <i class="bi bi-pencil-square me-1"></i>ভর্তি আবেদন
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== 2. CLEAN EXECUTIVE SPLIT HERO + FRAMED SHOWCASE ===== -->
+  <section id="home" class="v3-hero-stage">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <!-- Left 6-Col: Clean Typographic Authority -->
+        <div class="col-lg-6">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+            <span class="v3-hero-pill">
+              <span class="v3-pulse-dot"></span>
+              <span>মাউশি ও মাদরাসা শিক্ষা বোর্ড অনুমোদিত</span>
+            </span>
+            <span class="v3-eiin-chip">EIIN: 105891 · স্থাপিত ১৯৭৫</span>
+          </div>
+
+          <h1 class="v3-hero-title mb-3">
+            কুরআন, নৈতিকতা ও <span class="v3-gold-highlight">আধুনিক বিজ্ঞান</span> শিক্ষার আলোকিত বিদ্যাপীঠ
+          </h1>
+
+          <p class="v3-hero-lead mb-4">
+            নূরুল উলূম ডিজিটাল আলিম একাডেমি — ইবতেদায়ী, দাখিল (সাধারণ ও বিজ্ঞান) এবং আলিম পর্যায়ে পূর্ণাঙ্গ ইএমআইএস ও প্রযুক্তিনির্ভর মানসম্মত শিক্ষা।
+          </p>
+
+          <div class="d-flex flex-wrap align-items-center gap-3">
+            <a href="#admission-desk" class="btn btn-gold btn-lg rounded-pill px-4">
+              <i class="bi bi-mortarboard-fill me-2"></i>অনলাইন ভর্তি ২০২৭
+            </a>
+            <a href="#admission-desk" class="btn v3-hero-outline-btn btn-lg rounded-pill px-4">
+              <i class="bi bi-search me-2 text-warning"></i>ফলাফল যাচাই
+            </a>
+          </div>
+
+          <!-- Clean Micro-Metrics Strip -->
+          <div class="v3-hero-trust-row row g-3">
+            <div class="col-4">
+              <div class="v3-trust-val text-warning">৯৮.২%</div>
+              <div class="v3-trust-label">বোর্ড পাশের হার</div>
+            </div>
+            <div class="col-4">
+              <div class="v3-trust-val">১,০২৭+</div>
+              <div class="v3-trust-label">নিয়মিত শিক্ষার্থী</div>
+            </div>
+            <div class="col-4">
+              <div class="v3-trust-val">৫১+ বছর</div>
+              <div class="v3-trust-label">গৌরবময় ঐতিহ্য</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 6-Col: Precision-Framed Campus Showcase -->
+        <div class="col-lg-6">
+          <div class="v3-showcase-frame">
+            <span class="v3-top-float-badge">
+              <i class="bi bi-patch-check-fill text-warning me-1"></i>DSHE 11/11 · MPO ভুক্ত
+            </span>
+
+            <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4800">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="স্লাইড ১"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="স্লাইড ২"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="স্লাইড ৩"></button>
+              </div>
+
+              <div class="carousel-inner">
+                <div class="carousel-item active hero-slide" style="background-image: url('../assets/images/campus-hero.jpg')">
+                  <div class="hero-slide-overlay"></div>
+                  <div class="v3-slide-caption">
+                    <span class="badge rounded-pill bg-warning text-dark fw-bold mb-2">মূল একাডেমিক ভবন</span>
+                    <h2 class="h5 fw-bold mb-1">সবুজ ও নিরাপদ ডিজিটাল ক্যাম্পাস</h2>
+                    <p class="small text-white-50 mb-0">২৪ ঘণ্টা সিসিটিভি নজরদারি ও প্রশস্ত শ্রেণিকক্ষ</p>
+                  </div>
+                </div>
+
+                <div class="carousel-item hero-slide" style="background-image: url('../assets/images/digital-lab.jpg')">
+                  <div class="hero-slide-overlay"></div>
+                  <div class="v3-slide-caption">
+                    <span class="badge rounded-pill bg-success fw-bold mb-2">ডিজিটাল আইসিটি উইং</span>
+                    <h2 class="h5 fw-bold mb-1">শেখ রাসেল ডিজিটাল কম্পিউটার ল্যাব</h2>
+                    <p class="small text-white-50 mb-0">২৫টি আধুনিক কম্পিউটার ও মাল্টিমিডিয়া প্রজেক্টর</p>
+                  </div>
+                </div>
+
+                <div class="carousel-item hero-slide" style="background-image: url('../assets/images/library.jpg')">
+                  <div class="hero-slide-overlay"></div>
+                  <div class="v3-slide-caption">
+                    <span class="badge rounded-pill bg-info text-dark fw-bold mb-2">একাডেমিক পাঠাগার</span>
+                    <h2 class="h5 fw-bold mb-1">৪,৫০০+ বইসমৃদ্ধ কেন্দ্রীয় গ্রন্থাগার</h2>
+                    <p class="small text-white-50 mb-0">ইসলামি বিশ্বকোষ, বিজ্ঞান ও রেফারেন্স কর্নার</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sleek Bottom-Right Glass Navigation Controls -->
+              <div class="v3-carousel-nav-group">
+                <button class="v3-frame-ctrl" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="পূর্ববর্তী">
+                  <i class="bi bi-chevron-left"></i>
+                </button>
+                <button class="v3-frame-ctrl" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="পরবর্তী">
+                  <i class="bi bi-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. DOCKED CLICKABLE NEWS TICKER ===== -->
+  <div class="news-ticker-bar d-flex align-items-center">
+    <div class="ticker-label flex-shrink-0">
+      <i class="bi bi-broadcast me-2"></i>তাৎক্ষণিক নোটিশ
+    </div>
+    <div class="ticker-wrapper flex-grow-1 overflow-hidden">
+      <div class="ticker-track">
+        <button type="button" class="ticker-item js-notice-open" data-badge="ভর্তি" data-date="০১ ডিসেম্বর, ২০২৬" data-title="২০২৭ শিক্ষাবর্ষে ডিজিটাল লটারি ও ভর্তি বিজ্ঞপ্তি" data-body="আগামী ১০ ডিসেম্বর থেকে অনলাইন ও অফলাইন ভর্তি ফরম বিতরণ শুরু হবে। ১৭ ডিজিটের জন্ম নিবন্ধন সনদ ও ২ কপি পাসপোর্ট সাইজ ছবি আবশ্যক।">
+          <i class="bi bi-circle-fill me-2 text-warning" style="font-size:.45rem;vertical-align:middle"></i>২০২৭ শিক্ষাবর্ষে ইবতেদায়ী, দাখিল ও আলিম শ্রেণিতে ভর্তি চলছে — ১০ ডিসেম্বর থেকে ফরম বিতরণ।
+        </button>
+        <button type="button" class="ticker-item js-notice-open" data-badge="পরীক্ষা" data-date="২৮ নভেম্বর, ২০২৬" data-title="বার্ষিক পরীক্ষার ফলাফল ও মেধাতালিকা প্রকাশ" data-body="সকল শ্রেণির বার্ষিক পরীক্ষার ফলাফল আগামী ১৫ ডিসেম্বর সকাল ১০টায় প্রতিষ্ঠানের ডিজিটাল নোটিশ বোর্ডে প্রকাশিত হবে।">
+          <i class="bi bi-circle-fill me-2 text-warning" style="font-size:.45rem;vertical-align:middle"></i>বার্ষিক পরীক্ষার ফলাফল ও মেধাতালিকা আগামী ১৫ ডিসেম্বর সকাল ১০টায় প্রকাশিত হবে।
+        </button>
+        <button type="button" class="ticker-item js-notice-open" data-badge="উপবৃত্তি" data-date="২২ নভেম্বর, ২০২৬" data-title="সমন্বিত উপবৃত্তি কর্মসূচি (HSP) তথ্য হালনাগাদ" data-body="উপবৃত্তিপ্রাপ্ত সকল শিক্ষার্থীর অভিভাবকের জাতীয় পরিচয়পত্র ও সচল মোবাইল ব্যাংকিং নম্বর আগামী ৫ দিনের মধ্যে ইএমআইএস অফিসে জমা দিন।">
+          <i class="bi bi-circle-fill me-2 text-warning" style="font-size:.45rem;vertical-align:middle"></i>সমন্বিত উপবৃত্তি (HSP) তথ্য ও মোবাইল ব্যাংকিং নম্বর হালনাগাদ চলছে।
+        </button>
+        <!-- Duplicate for seamless loop -->
+        <button type="button" class="ticker-item js-notice-open" data-badge="ভর্তি" data-date="০১ ডিসেম্বর, ২০২৬" data-title="২০২৭ শিক্ষাবর্ষে ডিজিটাল লটারি ও ভর্তি বিজ্ঞপ্তি" data-body="আগামী ১০ ডিসেম্বর থেকে অনলাইন ও অফলাইন ভর্তি ফরম বিতরণ শুরু হবে।">
+          <i class="bi bi-circle-fill me-2 text-warning" style="font-size:.45rem;vertical-align:middle"></i>২০২৭ শিক্ষাবর্ষে ইবতেদায়ী, দাখিল ও আলিম শ্রেণিতে ভর্তি চলছে — ১০ ডিসেম্বর থেকে ফরম বিতরণ।
+        </button>
+        <button type="button" class="ticker-item js-notice-open" data-badge="পরীক্ষা" data-date="২৮ নভেম্বর, ২০২৬" data-title="বার্ষিক পরীক্ষার ফলাফল ও মেধাতালিকা প্রকাশ" data-body="সকল শ্রেণির বার্ষিক পরীক্ষার ফলাফল আগামী ১৫ ডিসেম্বর সকাল ১০টায় প্রকাশিত হবে।">
+          <i class="bi bi-circle-fill me-2 text-warning" style="font-size:.45rem;vertical-align:middle"></i>বার্ষিক পরীক্ষার ফলাফল ও মেধাতালিকা আগামী ১৫ ডিসেম্বর সকাল ১০টায় প্রকাশিত হবে।
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 4. BURNISHED GOLD STATS BAND ===== -->
+  <section class="stats-section py-5">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <h2 class="display-5 fw-bold counter" data-target="1027" data-suffix="+">0</h2>
+            <p class="mb-0 fw-bold text-dark">নিয়মিত শিক্ষার্থী</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <h2 class="display-5 fw-bold counter" data-target="38" data-suffix="+">0</h2>
+            <p class="mb-0 fw-bold text-dark">এমপিও ও অভিজ্ঞ শিক্ষক</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <h2 class="display-5 fw-bold counter" data-target="51" data-suffix=" বছর">0</h2>
+            <p class="mb-0 fw-bold text-dark">গৌরবময় শিক্ষার ঐতিহ্য</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <h2 class="display-5 fw-bold counter" data-target="98" data-suffix="%">0</h2>
+            <p class="mb-0 fw-bold text-dark">বোর্ড পরীক্ষার পাশের হার</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. ABOUT HERITAGE SNIPPET ===== -->
+  <section class="py-5 py-lg-6" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="about-img-grid position-relative">
+            <img src="../assets/images/campus-hero.jpg" alt="নূরুল উলূম একাডেমি ক্যাম্পাস" class="img-fluid rounded-4 shadow-lg" />
+            <div class="about-badge text-white rounded-4 p-3 shadow-lg position-absolute">
+              <h5 class="fw-bold mb-0 text-warning">১৯৭৫</h5>
+              <small>স্থাপিত · ৫১+ বছর</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <span class="section-tag">প্রতিষ্ঠান পরিচিতি</span>
+          <h2 class="section-heading">নৈতিকতা ও <span class="text-emerald">আধুনিক বিজ্ঞানের</span> আলোকিত মিলন</h2>
+          <p class="text-muted mb-3 lh-lg">
+            ১৯৭৫ সালে প্রতিষ্ঠিত নূরুল উলূম ডিজিটাল আলিম একাডেমি ইসলামী মূল্যবোধ, আরবি-কুরআন শিক্ষার পাশাপাশি আধুনিক বিজ্ঞান, ইংরেজি ও তথ্যপ্রযুক্তিতে অঞ্চলের অন্যতম শীর্ষস্থানীয় এমপিওভুক্ত বিদ্যাপীঠ।
+          </p>
+          <p class="text-muted mb-4 lh-lg">
+            বাংলাদেশ মাদরাসা শিক্ষা বোর্ড ও মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর (DSHE)-এর সকল নির্দেশনা অনুসরণ করে পূর্ণাঙ্গ ইএমআইএস ও ডিজিটাল ব্যবস্থাপনায় প্রতিষ্ঠানটি পরিচালিত হচ্ছে।
+          </p>
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                <span class="fw-semibold">বোর্ড স্বীকৃত ও এমপিওভুক্ত</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                <span class="fw-semibold">শেখ রাসেল ডিজিটাল ল্যাব</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                <span class="fw-semibold">সমৃদ্ধ বিজ্ঞানাগার ও পাঠাগার</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                <span class="fw-semibold">সমন্বিত উপবৃত্তি (HSP) সহায়তা</span>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#programs" class="btn btn-emerald btn-lg rounded-pill px-4">বিভাগসমূহ দেখুন</a>
+            <a href="#notices" class="btn btn-outline-dark btn-lg rounded-pill px-4">নোটিশ বোর্ড</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. CHAIRMAN & PRINCIPAL SPEECH ===== -->
+  <section class="speech-section py-5 py-lg-6" id="speeches">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">প্রশাসন ও দিকনির্দেশনা</span>
+        <h2 class="section-heading">প্রতিষ্ঠান প্রধান ও <span class="text-emerald">সভাপতির বাণী</span></h2>
+        <p class="text-muted col-lg-6 mx-auto">স্বচ্ছ প্রশাসন, শৃঙ্খলা এবং নৈতিক ও প্রযুক্তিনির্ভর শিক্ষাব্যবস্থায় প্রতিশ্রুতিবদ্ধ নেতৃত্ব।</p>
+      </div>
+
+      <div class="row g-5 align-items-stretch">
+        <!-- Chairman -->
+        <div class="col-lg-6">
+          <div class="speech-card h-100">
+            <div class="speech-card-header chairman-header">
+              <div class="speech-header-bg"></div>
+              <div class="speech-header-content d-flex align-items-end gap-4">
+                <div class="speech-avatar-wrap flex-shrink-0">
+                  <img src="../assets/images/chairman.jpg" alt="সভাপতি" class="speech-avatar" />
+                  <span class="speech-avatar-icon bg-warning"><i class="bi bi-award-fill text-dark"></i></span>
+                </div>
+                <div class="pb-1">
+                  <h5 class="fw-bold text-white mb-0">অ্যাডভোকেট মোঃ নুরুল আমিন</h5>
+                  <p class="text-warning mb-0 small fw-semibold">সভাপতি, গভর্নিং বডি</p>
+                  <p class="text-white-50 mb-0" style="font-size:.78rem">নূরুল উলূম একাডেমি · প্রতিষ্ঠা ১৯৭৫</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="speech-card-body">
+              <div class="speech-quote-icon"><i class="bi bi-quote"></i></div>
+              <p class="speech-text">
+                অত্যন্ত গর্ব ও দায়িত্ববোধের সাথে আমি আপনাদের নূরুল উলূম ডিজিটাল আলিম একাডেমিতে স্বাগত জানাচ্ছি। পাঁচ দশকেরও বেশি সময় ধরে আমরা নৈতিকতা ও জ্ঞানচর্চার আলোকবর্তিকা হিসেবে প্রজন্মের পর প্রজন্ম আদর্শ নাগরিক গড়ে তুলছি।
+              </p>
+              <p class="speech-text mb-0">
+                নিরাপদ ক্যাম্পাস, উপবৃত্তি বিতরণে শতভাগ স্বচ্ছতা এবং আধুনিক বিজ্ঞানাগার ও ডিজিটাল ল্যাব উন্নয়নে আমাদের পরিচালনা পর্ষদ সর্বদা সচেষ্ট রয়েছে।
+              </p>
+              <div class="speech-signature mt-4">
+                <svg viewBox="0 0 180 50" class="signature-svg" aria-hidden="true">
+                  <path d="M10,35 Q30,10 50,30 T90,25 Q110,15 130,30 T170,20" stroke="#0F766E" stroke-width="2" fill="none" stroke-linecap="round"/>
+                  <path d="M10,40 Q60,38 170,42" stroke="#D97706" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <p class="text-muted small mb-0 mt-1">অ্যাডভোকেট মোঃ নুরুল আমিন</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Principal -->
+        <div class="col-lg-6">
+          <div class="speech-card h-100">
+            <div class="speech-card-header principal-header">
+              <div class="speech-header-bg"></div>
+              <div class="speech-header-content d-flex align-items-end gap-4">
+                <div class="speech-avatar-wrap flex-shrink-0">
+                  <img src="../assets/images/principal.jpg" alt="অধ্যক্ষ" class="speech-avatar" />
+                  <span class="speech-avatar-icon bg-success"><i class="bi bi-mortarboard-fill text-white"></i></span>
+                </div>
+                <div class="pb-1">
+                  <h5 class="fw-bold text-white mb-0">মাওলানা মোঃ হাবিবুর রহমান</h5>
+                  <p class="text-warning mb-0 small fw-semibold">অধ্যক্ষ (প্রতিষ্ঠান প্রধান) · কামিল, এম.এ</p>
+                  <p class="text-white-50 mb-0" style="font-size:.78rem">সদস্য সচিব, গভর্নিং বডি</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="speech-card-body">
+              <div class="speech-quote-icon"><i class="bi bi-quote"></i></div>
+              <p class="speech-text">
+                শিক্ষার্থীদের মেধা ও চরিত্র গঠনে অভিভাবক, শিক্ষক ও গভর্নিং বডির সমন্বিত প্রয়াস অব্যাহত রয়েছে। আমাদের লক্ষ্য কুরআন-হাদিসের গভীর জ্ঞানের সাথে আধুনিক বিজ্ঞান ও তথ্যপ্রযুক্তির সেতু রচনা করা।
+              </p>
+              <p class="speech-text mb-0">
+                সরকারি নির্দেশনা অনুযায়ী প্রতিষ্ঠানের সকল তথ্য, রুটিন ও ফলাফল সবার জন্য উন্মুক্ত করা হয়েছে। আমি প্রতিটি শিক্ষার্থীকে এই আলোকিত যাত্রায় অংশগ্রহণের আহ্বান জানাই।
+              </p>
+              <div class="speech-signature mt-4">
+                <svg viewBox="0 0 180 50" class="signature-svg" aria-hidden="true">
+                  <path d="M10,30 Q40,5 70,28 T120,22 Q145,12 170,28" stroke="#0F766E" stroke-width="2" fill="none" stroke-linecap="round"/>
+                  <path d="M10,40 Q80,36 170,42" stroke="#D97706" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <p class="text-muted small mb-0 mt-1">মাওলানা মোঃ হাবিবুর রহমান</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7. FEATURED ACADEMIC STREAMS ===== -->
+  <section class="py-5 py-lg-6" id="programs">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">একাডেমিক বিভাগ</span>
+        <h2 class="section-heading">আমাদের সমৃদ্ধ <span class="text-emerald">শিক্ষা প্রোগ্রাম</span></h2>
+        <p class="text-muted col-lg-7 mx-auto">দ্বীনি শিক্ষা ও আধুনিক বিজ্ঞান-প্রযুক্তির সমন্বয়ে গঠিত বোর্ড অনুমোদিত স্তরসমূহ।</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4">
+          <div class="course-card card h-100 shadow-sm">
+            <div class="card-img-top course-thumb overflow-hidden">
+              <img src="../assets/images/library.jpg" alt="ইবতেদায়ী ও হিফজ" class="img-fluid" />
+              <span class="course-badge bg-success">১ম – ৫ম শ্রেণি</span>
+            </div>
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-book-half text-emerald fs-5"></i>
+                <h5 class="mb-0 fw-bold">ইবতেদায়ী ও তাজবিদ বিভাগ</h5>
+              </div>
+              <p class="text-muted small mb-3">বিশুদ্ধ কুরআন তেলাওয়াত, তাজবিদ, আরবি ভিত্তির পাশাপাশি বাংলা, ইংরেজি ও প্রাথমিক গণিতের দৃঢ় প্রস্তুতি।</p>
+              <div class="d-flex justify-content-between align-items-center small text-muted">
+                <span><i class="bi bi-people-fill me-1"></i>২৮৩ শিক্ষার্থী</span>
+                <span><i class="bi bi-clock-fill me-1"></i>প্রভাতী শিফট</span>
+                <span><i class="bi bi-star-fill text-warning me-1"></i>৪.৯</span>
+              </div>
+            </div>
+            <div class="card-footer bg-white border-0 px-4 pb-4">
+              <a href="#school-classes" class="btn btn-outline-dark w-100 rounded-pill">শ্রেণি বিস্তারিত দেখুন</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="course-card card h-100 shadow-sm">
+            <div class="card-img-top course-thumb overflow-hidden">
+              <img src="../assets/images/science-lab.jpg" alt="দাখিল বিজ্ঞান" class="img-fluid" />
+              <span class="course-badge bg-warning text-dark">৬ষ্ঠ – ১০ম (দাখিল)</span>
+            </div>
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-eyedropper text-warning fs-5"></i>
+                <h5 class="mb-0 fw-bold">দাখিল (সাধারণ ও বিজ্ঞান)</h5>
+              </div>
+              <p class="text-muted small mb-3">আল-কুরআন, হাদিস, ফিকহ ও আরবির পাশাপাশি পদার্থ, রসায়ন, জীববিজ্ঞান ও উচ্চতর গণিত ব্যবহারিক শিক্ষা।</p>
+              <div class="d-flex justify-content-between align-items-center small text-muted">
+                <span><i class="bi bi-people-fill me-1"></i>৬০০ শিক্ষার্থী</span>
+                <span><i class="bi bi-clock-fill me-1"></i>দিবা শিফট</span>
+                <span><i class="bi bi-star-fill text-warning me-1"></i>৪.৯</span>
+              </div>
+            </div>
+            <div class="card-footer bg-white border-0 px-4 pb-4">
+              <a href="#class-list" class="btn btn-outline-dark w-100 rounded-pill">রুটিন ও আসন দেখুন</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="course-card card h-100 shadow-sm">
+            <div class="card-img-top course-thumb overflow-hidden">
+              <img src="../assets/images/digital-lab.jpg" alt="আলিম ও আইসিটি" class="img-fluid" />
+              <span class="course-badge bg-dark">আলিম (১১–১২)</span>
+            </div>
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-laptop-fill text-emerald fs-5"></i>
+                <h5 class="mb-0 fw-bold">আলিম ও ডিজিটাল আইসিটি</h5>
+              </div>
+              <p class="text-muted small mb-3">বিশ্ববিদ্যালয় ভর্তি ও উচ্চতর ইসলামিক স্কলারশিপের জন্য গবেষণামুখী পাঠদান এবং শেখ রাসেল ডিজিটাল ল্যাবে কোডিং।</p>
+              <div class="d-flex justify-content-between align-items-center small text-muted">
+                <span><i class="bi bi-people-fill me-1"></i>১৪৪ শিক্ষার্থী</span>
+                <span><i class="bi bi-clock-fill me-1"></i>২ বছর</span>
+                <span><i class="bi bi-star-fill text-warning me-1"></i>৫.০</span>
+              </div>
+            </div>
+            <div class="card-footer bg-white border-0 px-4 pb-4">
+              <a href="#admission-desk" class="btn btn-emerald w-100 rounded-pill">ভর্তি আবেদন করুন</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. NOTICE BOARD + EVENTS + QUICK DOWNLOADS ===== -->
+  <section class="py-5 py-lg-6 bg-white border-top border-bottom" id="notices">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">অফিসিয়াল বিজ্ঞপ্তি</span>
+        <h2 class="section-heading">ডিজিটাল <span class="text-emerald">নোটিশ বোর্ড</span></h2>
+        <p class="text-muted col-lg-6 mx-auto">যেকোনো নোটিশে ক্লিক করে পূর্ণাঙ্গ সার্কুলার পড়ুন অথবা বিভাগ অনুযায়ী ফিল্টার করুন।</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Left 8-col Pinned Board -->
+        <div class="col-lg-8">
+          <div class="notice-board-frame">
+            <div class="notice-board-header d-flex flex-wrap align-items-center justify-content-between gap-2 px-4 py-3">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-pin-angle-fill fs-5 text-warning"></i>
+                <span class="fw-bold text-white">সাম্প্রতিক সার্কুলার</span>
+              </div>
+              <div class="d-flex flex-wrap gap-1">
+                <button type="button" class="notice-filter-pill active" data-cat="all">সকল</button>
+                <button type="button" class="notice-filter-pill" data-cat="admission">ভর্তি</button>
+                <button type="button" class="notice-filter-pill" data-cat="exam">পরীক্ষা</button>
+                <button type="button" class="notice-filter-pill" data-cat="stipend">উপবৃত্তি</button>
+                <button type="button" class="notice-filter-pill" data-cat="event">অনুষ্ঠান</button>
+              </div>
+            </div>
+
+            <div class="notice-board-body p-3 p-md-4">
+              <div class="notice-item-wrap" data-cat="admission">
+                <div class="notice-item d-flex gap-3 align-items-start js-notice-open"
+                     data-badge="ভর্তি বিজ্ঞপ্তি" data-date="০১ ডিসেম্বর, ২০২৬"
+                     data-title="২০২৭ শিক্ষাবর্ষে ডিজিটাল লটারি ও ভর্তি বিজ্ঞপ্তি"
+                     data-body="আগামী ১০ ডিসেম্বর থেকে অনলাইন ও অফলাইন ভর্তি ফরম বিতরণ শুরু হবে। ১৭ ডিজিটের জন্ম নিবন্ধন সনদ ও ২ কপি পাসপোর্ট সাইজ ছবি আবশ্যক।">
+                  <div class="notice-pin bg-danger"></div>
+                  <div class="flex-grow-1">
+                    <div class="d-flex flex-wrap justify-content-between align-items-start gap-1 mb-1">
+                      <h6 class="fw-bold mb-0">২০২৭ শিক্ষাবর্ষে ডিজিটাল লটারি ও ভর্তি বিজ্ঞপ্তি</h6>
+                      <span class="badge bg-danger-subtle text-danger border border-danger-subtle">জরুরি</span>
+                    </div>
+                    <p class="text-muted small mb-1">ইবতেদায়ী ১ম থেকে আলিম ১ম বর্ষে আবেদন চলছে। ১৭ ডিজিটের জন্ম নিবন্ধন আবশ্যক।</p>
+                    <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>০১ ডিসেম্বর, ২০২৬ · Memo: 2026/ADM/14</small>
+                  </div>
+                </div>
+                <div class="notice-divider"></div>
+              </div>
+
+              <div class="notice-item-wrap" data-cat="exam">
+                <div class="notice-item d-flex gap-3 align-items-start js-notice-open"
+                     data-badge="পরীক্ষা" data-date="২৮ নভেম্বর, ২০২৬"
+                     data-title="বার্ষিক পরীক্ষার ফলাফল ও মেধাতালিকা প্রকাশ সংক্রান্ত বিজ্ঞপ্তি"
+                     data-body="সকল শ্রেণির বার্ষিক পরীক্ষার ফলাফল আগামী ১৫ ডিসেম্বর সকাল ১০টায় প্রতিষ্ঠানের ওয়েবসাইট ও নোটিশ বোর্ডে প্রকাশিত হবে।">
+                  <div class="notice-pin bg-warning"></div>
+                  <div class="flex-grow-1">
+                    <div class="d-flex flex-wrap justify-content-between align-items-start gap-1 mb-1">
+                      <h6 class="fw-bold mb-0">বার্ষিক পরীক্ষার ফলাফল ও মেধাতালিকা প্রকাশ সংক্রান্ত বিজ্ঞপ্তি</h6>
+                      <span class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle">পরীক্ষা</span>
+                    </div>
+                    <p class="text-muted small mb-1">আগামী ১৫ ডিসেম্বর সকাল ১০টায় ওয়েবসাইট ও ডিজিটাল ফলাফল ডেস্কে প্রকাশ করা হবে।</p>
+                    <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>২৮ নভেম্বর, ২০২৬ · Memo: 2026/EXM/42</small>
+                  </div>
+                </div>
+                <div class="notice-divider"></div>
+              </div>
+
+              <div class="notice-item-wrap" data-cat="stipend">
+                <div class="notice-item d-flex gap-3 align-items-start js-notice-open"
+                     data-badge="উপবৃত্তি" data-date="২২ নভেম্বর, ২০২৬"
+                     data-title="সমন্বিত উপবৃত্তি কর্মসূচি (HSP) তথ্য ও মোবাইল ব্যাংকিং হালনাগাদ"
+                     data-body="উপবৃত্তিপ্রাপ্ত সকল শিক্ষার্থীর অভিভাবকের জাতীয় পরিচয়পত্র (NID) ও সচল বিকাশ/নগদ নম্বর আগামী ৫ দিনের মধ্যে অফিসে জমা দেওয়ার নির্দেশ দেওয়া হলো।">
+                  <div class="notice-pin bg-success"></div>
+                  <div class="flex-grow-1">
+                    <div class="d-flex flex-wrap justify-content-between align-items-start gap-1 mb-1">
+                      <h6 class="fw-bold mb-0">সমন্বিত উপবৃত্তি কর্মসূচি (HSP) তথ্য হালনাগাদ</h6>
+                      <span class="badge bg-success-subtle text-success border border-success-subtle">উপবৃত্তি</span>
+                    </div>
+                    <p class="text-muted small mb-1">অভিভাবকের NID ও সচল বিকাশ/নগদ নম্বর ৫ কর্মদিবসের মধ্যে ইএমআইএস ডেস্কে জমা দিন।</p>
+                    <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>২২ নভেম্বর, ২০২৬ · Memo: 2026/STP/09</small>
+                  </div>
+                </div>
+                <div class="notice-divider"></div>
+              </div>
+
+              <div class="notice-item-wrap" data-cat="event">
+                <div class="notice-item d-flex gap-3 align-items-start js-notice-open"
+                     data-badge="অনুষ্ঠান" data-date="১৬ নভেম্বর, ২০২৬"
+                     data-title="মহান বিজয় দিবস উদযাপন, কিরাত ও দোয়া মাহফিল"
+                     data-body="১৬ ডিসেম্বর সকাল ৮টায় জাতীয় পতাকা উত্তোলন, কিরাত প্রতিযোগিতা, দোয়া মাহফিল ও আলোচনা সভায় সকল শিক্ষক-শিক্ষার্থীর উপস্থিতি বাধ্যতামূলক।">
+                  <div class="notice-pin bg-primary"></div>
+                  <div class="flex-grow-1">
+                    <div class="d-flex flex-wrap justify-content-between align-items-start gap-1 mb-1">
+                      <h6 class="fw-bold mb-0">মহান বিজয় দিবস উদযাপন, কিরাত ও দোয়া মাহফিল</h6>
+                      <span class="badge bg-primary-subtle text-primary border border-primary-subtle">অনুষ্ঠান</span>
+                    </div>
+                    <p class="text-muted small mb-1">১৬ ডিসেম্বর সকাল ৮টায় জাতীয় পতাকা উত্তোলন, কিরাত প্রতিযোগিতা ও দোয়া মাহফিল।</p>
+                    <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>১৬ নভেম্বর, ২০২৬ · Memo: 2026/GEN/88</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-ivory border-top px-4 py-3 d-flex justify-content-between align-items-center">
+              <small class="text-muted">প্রদর্শিত হচ্ছে <strong id="noticeVisibleCount">4</strong>টি অফিসিয়াল নোটিশ</small>
+              <a href="#admission-desk" class="btn btn-sm btn-emerald rounded-pill px-3">ফলাফল ও ভর্তি ডেস্ক →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 4-col Events + Downloads -->
+        <div class="col-lg-4 d-flex flex-column gap-4">
+          <div class="notice-side-card">
+            <div class="notice-side-header d-flex align-items-center gap-2 px-4 py-3">
+              <i class="bi bi-calendar-event-fill text-warning"></i>
+              <span class="fw-bold text-white">আসন্ন একাডেমিক কর্মসূচি</span>
+            </div>
+            <div class="p-3">
+              <div class="event-item d-flex gap-3 align-items-center p-2 rounded-3 mb-2">
+                <div class="event-date text-center flex-shrink-0">
+                  <span class="d-block fw-bold fs-5 lh-1">১০</span>
+                  <small>ডিসেম্বর</small>
+                </div>
+                <div>
+                  <h6 class="fw-bold mb-0 small">ভর্তি ফরম বিতরণ শুরু</h6>
+                  <small class="text-muted">একাডেমিক ও অনলাইন ডেস্ক</small>
+                </div>
+              </div>
+              <div class="event-item d-flex gap-3 align-items-center p-2 rounded-3 mb-2">
+                <div class="event-date text-center flex-shrink-0">
+                  <span class="d-block fw-bold fs-5 lh-1">১৫</span>
+                  <small>ডিসেম্বর</small>
+                </div>
+                <div>
+                  <h6 class="fw-bold mb-0 small">বার্ষিক পরীক্ষার ফলাফল প্রকাশ</h6>
+                  <small class="text-muted">সকাল ১০:০০ · মূল অডিটোরিয়াম</small>
+                </div>
+              </div>
+              <div class="event-item d-flex gap-3 align-items-center p-2 rounded-3">
+                <div class="event-date text-center flex-shrink-0">
+                  <span class="d-block fw-bold fs-5 lh-1">১৬</span>
+                  <small>ডিসেম্বর</small>
+                </div>
+                <div>
+                  <h6 class="fw-bold mb-0 small">বিজয় দিবস ও কিরাত মাহফিল</h6>
+                  <small class="text-muted">সকাল ৮:০০ · ক্যাম্পাস প্রাঙ্গণ</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="notice-side-card">
+            <div class="notice-side-header d-flex align-items-center gap-2 px-4 py-3">
+              <i class="bi bi-download text-warning"></i>
+              <span class="fw-bold text-white">প্রয়োজনীয় ডাউনলোড</span>
+            </div>
+            <div class="p-3">
+              <a href="#" class="download-item js-download-toast d-flex align-items-center gap-3 p-2 rounded-3 text-decoration-none mb-2" data-doc="ভর্তি প্রসপেক্টাস ২০২৭ (PDF)">
+                <div class="bg-danger-subtle rounded-3 p-2"><i class="bi bi-file-earmark-pdf-fill text-danger fs-5"></i></div>
+                <div class="flex-grow-1">
+                  <h6 class="fw-bold mb-0 small text-dark">ভর্তি প্রসপেক্টাস ২০২৭</h6>
+                  <small class="text-muted">PDF · ২.১ MB</small>
+                </div>
+                <i class="bi bi-cloud-arrow-down text-muted"></i>
+              </a>
+              <a href="#" class="download-item js-download-toast d-flex align-items-center gap-3 p-2 rounded-3 text-decoration-none mb-2" data-doc="সাপ্তাহিক ক্লাস রুটিন ও সিলেবাস">
+                <div class="bg-emerald-subtle rounded-3 p-2"><i class="bi bi-file-earmark-text-fill text-emerald fs-5"></i></div>
+                <div class="flex-grow-1">
+                  <h6 class="fw-bold mb-0 small text-dark">সাপ্তাহিক ক্লাস রুটিন ও সিলেবাস</h6>
+                  <small class="text-muted">PDF · ৪৫০ KB</small>
+                </div>
+                <i class="bi bi-cloud-arrow-down text-muted"></i>
+              </a>
+              <a href="#" class="download-item js-download-toast d-flex align-items-center gap-3 p-2 rounded-3 text-decoration-none" data-doc="উপবৃত্তি (HSP) আবেদন ফরম">
+                <div class="bg-warning-subtle rounded-3 p-2"><i class="bi bi-file-earmark-check-fill text-warning-emphasis fs-5"></i></div>
+                <div class="flex-grow-1">
+                  <h6 class="fw-bold mb-0 small text-dark">উপবৃত্তি (HSP) আবেদন ফরম</h6>
+                  <small class="text-muted">DOCX · ১৮০ KB</small>
+                </div>
+                <i class="bi bi-cloud-arrow-down text-muted"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9. FACULTY SHOWCASE ===== -->
+  <section class="py-5 py-lg-6" id="faculty">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">শিক্ষকমণ্ডলী</span>
+        <h2 class="section-heading">আমাদের <span class="text-emerald">দক্ষ ও অভিজ্ঞ শিক্ষকবৃন্দ</span></h2>
+        <p class="text-muted col-lg-6 mx-auto">মাদরাসা শিক্ষা বোর্ড অনুমোদিত, উচ্চতর ডিগ্রিধারী এবং ডিজিটাল পাঠদানে প্রশিক্ষিত শিক্ষকমণ্ডলী।</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="faculty-card text-center p-4 rounded-4 shadow-sm h-100">
+            <div class="faculty-img mx-auto mb-3">
+              <img src="../assets/images/principal.jpg" alt="মাওলানা মোঃ হাবিবুর রহমান" />
+            </div>
+            <span class="badge rounded-pill bg-emerald-subtle mb-2">আল-কুরআন ও হাদিস</span>
+            <h6 class="fw-bold mb-1">মাওলানা মোঃ হাবিবুর রহমান</h6>
+            <p class="text-emerald small fw-semibold mb-2">অধ্যক্ষ (প্রতিষ্ঠান প্রধান)</p>
+            <p class="text-muted small">কামিল, এম.এ · ইনডেক্স: IND-104218</p>
+            <a href="tel:01711-000101" class="btn btn-sm btn-outline-dark rounded-pill px-3 mt-1"><i class="bi bi-telephone me-1 text-emerald"></i>01711-000101</a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="faculty-card text-center p-4 rounded-4 shadow-sm h-100">
+            <div class="faculty-img mx-auto mb-3">
+              <img src="../assets/images/vice-principal.jpg" alt="মোসাম্মৎ ফাতেমা খাতুন" />
+            </div>
+            <span class="badge rounded-pill bg-emerald-subtle mb-2">বাংলা ও GRS কর্মকর্তা</span>
+            <h6 class="fw-bold mb-1">মোসাম্মৎ ফাতেমা খাতুন</h6>
+            <p class="text-emerald small fw-semibold mb-2">উপাধ্যক্ষ / সহকারী প্রধান</p>
+            <p class="text-muted small">এম.এ, বি.এড · ইনডেক্স: IND-109842</p>
+            <a href="tel:01711-000102" class="btn btn-sm btn-outline-dark rounded-pill px-3 mt-1"><i class="bi bi-telephone me-1 text-emerald"></i>01711-000102</a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="faculty-card text-center p-4 rounded-4 shadow-sm h-100">
+            <div class="faculty-img mx-auto mb-3">
+              <img src="../assets/images/teacher-ict.svg" alt="মোঃ কামরুল হাসান" />
+            </div>
+            <span class="badge rounded-pill bg-emerald-subtle mb-2">আইসিটি ও RTI কর্মকর্তা</span>
+            <h6 class="fw-bold mb-1">মোঃ কামরুল হাসান</h6>
+            <p class="text-emerald small fw-semibold mb-2">জ্যেষ্ঠ শিক্ষক (তথ্যপ্রযুক্তি)</p>
+            <p class="text-muted small">বি.এসসি (সিএসই) · ইনডেক্স: IND-112340</p>
+            <a href="tel:01711-000103" class="btn btn-sm btn-outline-dark rounded-pill px-3 mt-1"><i class="bi bi-telephone me-1 text-emerald"></i>01711-000103</a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="faculty-card text-center p-4 rounded-4 shadow-sm h-100">
+            <div class="faculty-img mx-auto mb-3">
+              <img src="../assets/images/female-teacher.jpg" alt="সাদিয়া আফরিন" />
+            </div>
+            <span class="badge rounded-pill bg-emerald-subtle mb-2">ইংরেজি বিভাগ</span>
+            <h6 class="fw-bold mb-1">সাদিয়া আফরিন</h6>
+            <p class="text-emerald small fw-semibold mb-2">সহকারী শিক্ষক (ইংরেজি)</p>
+            <p class="text-muted small">এম.এ (ইংরেজি) · ইনডেক্স: IND-119022</p>
+            <a href="tel:01711-000105" class="btn btn-sm btn-outline-dark rounded-pill px-3 mt-1"><i class="bi bi-telephone me-1 text-emerald"></i>01711-000105</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10. FILTERABLE CLASS SCHEDULE TABLE ===== -->
+  <section class="py-5 py-lg-6 bg-white border-top border-bottom" id="class-list">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">সাপ্তাহিক পাঠদান</span>
+        <h2 class="section-heading">বিভাগভিত্তিক <span class="text-emerald">সক্রিয় শ্রেণি সূচি</span></h2>
+        <p class="text-muted col-lg-6 mx-auto">বিভাগ ফিল্টার অথবা সার্চ বক্স ব্যবহার করে নির্ধারিত শ্রেণির সময়সূচি ও আসন অবস্থা দেখুন।</p>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="classFilter">
+        <button class="btn btn-outline-dark active px-4" data-dept="all">সকল ধারা</button>
+        <button class="btn btn-outline-dark px-4" data-dept="ebt">ইবতেদায়ী</button>
+        <button class="btn btn-outline-dark px-4" data-dept="dak">দাখিল (সাধারণ)</button>
+        <button class="btn btn-outline-dark px-4" data-dept="sci">দাখিল (বিজ্ঞান)</button>
+        <button class="btn btn-outline-dark px-4" data-dept="alm">আলিম</button>
+      </div>
+
+      <div class="class-table-card">
+        <div class="class-table-header d-flex align-items-center justify-content-between px-4 py-3 flex-wrap gap-2">
+          <div class="d-flex align-items-center gap-2">
+            <i class="bi bi-journals text-warning fs-5"></i>
+            <span class="fw-bold text-white">অনুমোদিত শ্রেণি ও শাখাসমূহ — শিক্ষাবর্ষ ২০২৬–২৭</span>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <span class="badge bg-warning text-dark fw-bold">মোট ৬টি শাখা</span>
+            <input type="text" id="classSearch" class="form-control form-control-sm class-search" placeholder="শ্রেণি বা শিক্ষক খুঁজুন..." />
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table class-table mb-0">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>শ্রেণি ও বিষয়</th>
+                <th>বিভাগ</th>
+                <th>শ্রেণি শিক্ষক</th>
+                <th>শিফট ও সময়</th>
+                <th>কক্ষ</th>
+                <th>শিক্ষার্থী</th>
+                <th>অবস্থা</th>
+              </tr>
+            </thead>
+            <tbody id="classTableBody">
+              <tr class="class-row" data-dept="ebt">
+                <td><span class="row-num">০১</span></td>
+                <td>
+                  <div class="class-name-cell">
+                    <div class="class-icon bg-emerald-subtle"><i class="bi bi-book text-emerald"></i></div>
+                    <div><span class="fw-bold d-block">ইবতেদায়ী ১ম – ৫ম</span><small class="text-muted">তাজবিদ, বাংলা, ইংরেজি, গণিত</small></div>
+                  </div>
+                </td>
+                <td><span class="dept-badge dept-ebt">ইবতেদায়ী</span></td>
+                <td><div class="teacher-cell"><img src="../assets/images/female-teacher.jpg" alt="শিক্ষক" /><span>সাদিয়া আফরিন</span></div></td>
+                <td><i class="bi bi-clock text-muted me-1"></i>প্রভাতী · ০৮:০০–১২:০০</td>
+                <td><i class="bi bi-geo-alt text-muted me-1"></i>ভবন-A (১০১–১০৫)</td>
+                <td><div class="student-count"><span class="fw-bold">২৮৩</span><span class="text-muted">/৩০০</span><div class="mini-progress"><div style="width:94%" class="bg-success"></div></div></div></td>
+                <td><span class="status-badge status-active">চলমান</span></td>
+              </tr>
+              <tr class="class-row" data-dept="dak">
+                <td><span class="row-num">০২</span></td>
+                <td>
+                  <div class="class-name-cell">
+                    <div class="class-icon bg-warning-subtle"><i class="bi bi-journal-text text-warning-emphasis"></i></div>
+                    <div><span class="fw-bold d-block">দাখিল ৬ষ্ঠ (শাখা ক, খ)</span><small class="text-muted">কুরআন, আরবি, সাধারণ বিষয়</small></div>
+                  </div>
+                </td>
+                <td><span class="dept-badge dept-dak">দাখিল সাধারণ</span></td>
+                <td><div class="teacher-cell"><img src="../assets/images/vice-principal.jpg" alt="শিক্ষক" /><span>মোসাম্মৎ ফাতেমা খাতুন</span></div></td>
+                <td><i class="bi bi-clock text-muted me-1"></i>দিবা · ১০:০০–০৩:৩০</td>
+                <td><i class="bi bi-geo-alt text-muted me-1"></i>ভবন-B (২০১–২০২)</td>
+                <td><div class="student-count"><span class="fw-bold">১৪২</span><span class="text-muted">/১৫০</span><div class="mini-progress"><div style="width:95%" class="bg-warning"></div></div></div></td>
+                <td><span class="status-badge status-active">চলমান</span></td>
+              </tr>
+              <tr class="class-row" data-dept="dak">
+                <td><span class="row-num">০৩</span></td>
+                <td>
+                  <div class="class-name-cell">
+                    <div class="class-icon bg-warning-subtle"><i class="bi bi-journal-bookmark text-warning-emphasis"></i></div>
+                    <div><span class="fw-bold d-block">দাখিল ৭ম ও ৮ম</span><small class="text-muted">আরবি, হাদিস, গণিত, আইসিটি</small></div>
+                  </div>
+                </td>
+                <td><span class="dept-badge dept-dak">দাখিল সাধারণ</span></td>
+                <td><div class="teacher-cell"><img src="../assets/images/teacher-ict.svg" alt="শিক্ষক" /><span>মোঃ কামরুল হাসান</span></div></td>
+                <td><i class="bi bi-clock text-muted me-1"></i>দিবা · ১০:০০–০৩:৩০</td>
+                <td><i class="bi bi-geo-alt text-muted me-1"></i>ভবন-B (২০৩–২০৬)</td>
+                <td><div class="student-count"><span class="fw-bold">২৫৬</span><span class="text-muted">/২৮০</span><div class="mini-progress"><div style="width:91%" class="bg-success"></div></div></div></td>
+                <td><span class="status-badge status-open">আসন আছে</span></td>
+              </tr>
+              <tr class="class-row" data-dept="sci">
+                <td><span class="row-num">০৪</span></td>
+                <td>
+                  <div class="class-name-cell">
+                    <div class="class-icon bg-primary-subtle"><i class="bi bi-eyedropper text-primary"></i></div>
+                    <div><span class="fw-bold d-block">দাখিল ৯ম – ১০ম (বিজ্ঞান)</span><small class="text-muted">পদার্থ, রসায়ন, জীববিজ্ঞান, উচ্চতর গণিত</small></div>
+                  </div>
+                </td>
+                <td><span class="dept-badge dept-sci">দাখিল বিজ্ঞান</span></td>
+                <td><div class="teacher-cell"><img src="../assets/images/teacher-ict.svg" alt="শিক্ষক" /><span>মোঃ কামরুল হাসান</span></div></td>
+                <td><i class="bi bi-clock text-muted me-1"></i>দিবা · ১০:০০–০৪:০০</td>
+                <td><i class="bi bi-geo-alt text-muted me-1"></i>সায়েন্স ব্লক-৩০১</td>
+                <td><div class="student-count"><span class="fw-bold">১০২</span><span class="text-muted">/১১০</span><div class="mini-progress"><div style="width:93%" class="bg-primary"></div></div></div></td>
+                <td><span class="status-badge status-active">চলমান</span></td>
+              </tr>
+              <tr class="class-row" data-dept="dak">
+                <td><span class="row-num">০৫</span></td>
+                <td>
+                  <div class="class-name-cell">
+                    <div class="class-icon bg-warning-subtle"><i class="bi bi-translate text-warning-emphasis"></i></div>
+                    <div><span class="fw-bold d-block">দাখিল ৯ম – ১০ম (সাধারণ)</span><small class="text-muted">তফসির, ফিকহ, আরবি সাহিত্য</small></div>
+                  </div>
+                </td>
+                <td><span class="dept-badge dept-dak">দাখিল সাধারণ</span></td>
+                <td><div class="teacher-cell"><img src="../assets/images/principal.jpg" alt="শিক্ষক" /><span>মাওলানা হাবিবুর রহমান</span></div></td>
+                <td><i class="bi bi-clock text-muted me-1"></i>দিবা · ১০:০০–০৪:০০</td>
+                <td><i class="bi bi-geo-alt text-muted me-1"></i>ভবন-B (৩০২)</td>
+                <td><div class="student-count"><span class="fw-bold">১০০</span><span class="text-muted">/১০০</span><div class="mini-progress"><div style="width:100%" class="bg-danger"></div></div></div></td>
+                <td><span class="status-badge status-full">পূর্ণ</span></td>
+              </tr>
+              <tr class="class-row" data-dept="alm">
+                <td><span class="row-num">০৬</span></td>
+                <td>
+                  <div class="class-name-cell">
+                    <div class="class-icon bg-danger-subtle"><i class="bi bi-mortarboard text-danger"></i></div>
+                    <div><span class="fw-bold d-block">আলিম ১ম – ২য় বর্ষ</span><small class="text-muted">ইসলামিক স্টাডিজ, আরবি ও বিজ্ঞান</small></div>
+                  </div>
+                </td>
+                <td><span class="dept-badge dept-alm">আলিম</span></td>
+                <td><div class="teacher-cell"><img src="../assets/images/principal.jpg" alt="শিক্ষক" /><span>মাওলানা হাবিবুর রহমান</span></div></td>
+                <td><i class="bi bi-clock text-muted me-1"></i>দিবা · ১০:০০–০৪:০০</td>
+                <td><i class="bi bi-geo-alt text-muted me-1"></i>আলিম ভবন-৪০১</td>
+                <td><div class="student-count"><span class="fw-bold">১৪৪</span><span class="text-muted">/১৬০</span><div class="mini-progress"><div style="width:90%" class="bg-success"></div></div></div></td>
+                <td><span class="status-badge status-open">আসন আছে</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bg-ivory border-top px-4 py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <small class="text-muted"><strong id="visibleCount">6</strong>টি শ্রেণির তথ্য প্রদর্শিত হচ্ছে</small>
+          <div class="d-flex gap-3 flex-wrap small">
+            <span class="d-flex align-items-center gap-1"><span class="bg-success rounded-circle d-inline-block" style="width:9px;height:9px"></span> চলমান</span>
+            <span class="d-flex align-items-center gap-1"><span class="bg-warning rounded-circle d-inline-block" style="width:9px;height:9px"></span> আসন আছে</span>
+            <span class="d-flex align-items-center gap-1"><span class="bg-danger rounded-circle d-inline-block" style="width:9px;height:9px"></span> পূর্ণ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 11. LEVEL-GROUPED MADRASA WING CARDS ===== -->
+  <section class="school-class-section py-5 py-lg-6" id="school-classes">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">স্তরভিত্তিক কাঠামো</span>
+        <h2 class="section-heading">মাদরাসার <span class="text-emerald">সকল স্তর ও শ্রেণি</span></h2>
+        <p class="text-muted col-lg-6 mx-auto">নূরানি ও ইবতেদায়ী থেকে শুরু করে আলিম পর্যন্ত প্রতিটি শ্রেণির শিক্ষক, সময় ও আসন বিন্যাস।</p>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" id="schoolLevelFilter">
+        <button class="school-tab-btn active" data-level="all"><i class="bi bi-grid-fill me-1"></i>সকল স্তর</button>
+        <button class="school-tab-btn" data-level="ebt"><i class="bi bi-star-fill me-1"></i>ইবতেদায়ী (১ম–৫ম)</button>
+        <button class="school-tab-btn" data-level="dakhil"><i class="bi bi-6-circle-fill me-1"></i>দাখিল (৬ষ্ঠ–১০ম)</button>
+        <button class="school-tab-btn" data-level="alim"><i class="bi bi-mortarboard-fill me-1"></i>আলিম (১১–১২)</button>
+      </div>
+
+      <div class="row g-4" id="schoolClassGrid">
+        <!-- Ebtedayi -->
+        <div class="col-12 school-level-group" data-level="ebt">
+          <div class="school-level-heading d-flex align-items-center gap-3 mb-3">
+            <div class="level-icon-wrap bg-emerald-subtle"><i class="bi bi-book-fill text-emerald"></i></div>
+            <div>
+              <h5 class="fw-bold mb-0">ইবতেদায়ী বিভাগ (প্রাথমিক স্তর)</h5>
+              <small class="text-muted">শ্রেণি: ১ম – ৫ম · নূরানি ও তাজবিদ ভিত্তিক</small>
+            </div>
+            <span class="badge bg-emerald-subtle ms-auto">২৮৩ শিক্ষার্থী</span>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#0D9488"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">ইবতেদায়ী ১ম – ৩য় শ্রেণি</h6><small class="text-muted">প্রভাতী শিফট (শাখা ক)</small></div>
+                    <span class="status-badge status-active">চলমান</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-emerald"></i><span>সাদিয়া আফরিন</span></div>
+                    <div><i class="bi bi-people-fill text-emerald"></i><span>১৬৫/১৮০ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-emerald"></i><span>সকাল ৮:০০ – ১১:৩০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-emerald"></i><span>কক্ষ E-101–103</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:92%;background:#0D9488"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#10B981"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">ইবতেদায়ী ৪র্থ – ৫ম শ্রেণি</h6><small class="text-muted">প্রভাতী শিফট (শাখা খ)</small></div>
+                    <span class="status-badge status-open">আসন আছে</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-success"></i><span>মোসাম্মৎ শিরিন আক্তার</span></div>
+                    <div><i class="bi bi-people-fill text-success"></i><span>১১৮/১২৫ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-success"></i><span>সকাল ৮:০০ – ১২:০০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-success"></i><span>কক্ষ E-104–105</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:94%;background:#10B981"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dakhil -->
+        <div class="col-12 school-level-group" data-level="dakhil">
+          <div class="school-level-heading d-flex align-items-center gap-3 mb-3">
+            <div class="level-icon-wrap bg-warning-subtle"><i class="bi bi-journal-bookmark-fill text-warning-emphasis"></i></div>
+            <div>
+              <h5 class="fw-bold mb-0">দাখিল বিভাগ (মাধ্যমিক স্তর)</h5>
+              <small class="text-muted">শ্রেণি: ৬ষ্ঠ – ১০ম · সাধারণ ও বিজ্ঞান শাখা</small>
+            </div>
+            <span class="badge bg-warning-subtle text-warning-emphasis ms-auto">৬০০ শিক্ষার্থী</span>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#F59E0B"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">দাখিল ৬ষ্ঠ শ্রেণি</h6><small class="text-muted">শাখা ক ও খ</small></div>
+                    <span class="status-badge status-active">চলমান</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-warning"></i><span>মোসাম্মৎ ফাতেমা খাতুন</span></div>
+                    <div><i class="bi bi-people-fill text-warning"></i><span>১৪২/১৫০ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-warning"></i><span>সকাল ১০:০০ – ৩:৩০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-warning"></i><span>কক্ষ D-201</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:95%;background:#F59E0B"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#0284C7"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">দাখিল ৭ম – ৮ম শ্রেণি</h6><small class="text-muted">শাখা ক ও খ</small></div>
+                    <span class="status-badge status-open">আসন আছে</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-primary"></i><span>মোঃ কামরুল হাসান</span></div>
+                    <div><i class="bi bi-people-fill text-primary"></i><span>২৫৬/২৮০ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-primary"></i><span>সকাল ১০:০০ – ৩:৩০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-primary"></i><span>কক্ষ D-203–206</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:91%;background:#0284C7"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#D97706"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">দাখিল ৯ম – ১০ম</h6><small class="text-muted">সাধারণ ও বিজ্ঞান</small></div>
+                    <span class="status-badge status-active">চলমান</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-danger"></i><span>মাওলানা হাবিবুর রহমান</span></div>
+                    <div><i class="bi bi-people-fill text-danger"></i><span>২০২/২১০ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-danger"></i><span>সকাল ১০:০০ – ৪:০০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-danger"></i><span>কক্ষ D-301–302</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:96%;background:#D97706"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alim -->
+        <div class="col-12 school-level-group" data-level="alim">
+          <div class="school-level-heading d-flex align-items-center gap-3 mb-3">
+            <div class="level-icon-wrap bg-danger-subtle"><i class="bi bi-mortarboard-fill text-danger"></i></div>
+            <div>
+              <h5 class="fw-bold mb-0">আলিম বিভাগ (উচ্চ মাধ্যমিক স্তর)</h5>
+              <small class="text-muted">একাদশ ও দ্বাদশ বর্ষ · সাধারণ ও বিজ্ঞান</small>
+            </div>
+            <span class="badge bg-danger-subtle text-danger ms-auto">১৪৪ শিক্ষার্থী</span>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#BE123C"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">আলিম ১ম বর্ষ</h6><small class="text-muted">একাদশ শ্রেণি</small></div>
+                    <span class="status-badge status-open">আসন আছে</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-danger"></i><span>মাওলানা হাবিবুর রহমান</span></div>
+                    <div><i class="bi bi-people-fill text-danger"></i><span>৭৬/৮০ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-danger"></i><span>সকাল ১০:০০ – ৪:০০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-danger"></i><span>কক্ষ A-401</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:95%;background:#BE123C"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="school-class-card">
+                <div class="scc-color-bar" style="background:#0F766E"></div>
+                <div class="scc-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div><h6 class="fw-bold mb-0">আলিম ২য় বর্ষ</h6><small class="text-muted">দ্বাদশ শ্রেণি</small></div>
+                    <span class="status-badge status-active">চলমান</span>
+                  </div>
+                  <div class="scc-info-grid">
+                    <div><i class="bi bi-person-fill text-emerald"></i><span>মোসাম্মৎ ফাতেমা খাতুন</span></div>
+                    <div><i class="bi bi-people-fill text-emerald"></i><span>৬৮/৮০ শিক্ষার্থী</span></div>
+                    <div><i class="bi bi-clock-fill text-emerald"></i><span>সকাল ১০:০০ – ৪:০০</span></div>
+                    <div><i class="bi bi-door-closed-fill text-emerald"></i><span>কক্ষ A-402</span></div>
+                  </div>
+                  <div class="mini-progress mt-2"><div style="width:85%;background:#0F766E"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary strip -->
+      <div class="school-summary-strip mt-5">
+        <div class="row g-3 text-center">
+          <div class="col-6 col-md-3">
+            <div class="school-stat-box" style="border-color:#0D9488">
+              <i class="bi bi-book-fill mb-2 text-emerald" style="font-size:1.5rem"></i>
+              <h5 class="fw-bold mb-0">২৮৩</h5>
+              <small class="text-muted">ইবতেদায়ী শিক্ষার্থী</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="school-stat-box" style="border-color:#F59E0B">
+              <i class="bi bi-journal-bookmark-fill mb-2 text-warning" style="font-size:1.5rem"></i>
+              <h5 class="fw-bold mb-0">৬০০</h5>
+              <small class="text-muted">দাখিল শিক্ষার্থী</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="school-stat-box" style="border-color:#BE123C">
+              <i class="bi bi-mortarboard-fill mb-2 text-danger" style="font-size:1.5rem"></i>
+              <h5 class="fw-bold mb-0">১৪৪</h5>
+              <small class="text-muted">আলিম শিক্ষার্থী</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="school-stat-box" style="border-color:#071A17">
+              <i class="bi bi-trophy-fill mb-2 text-dark" style="font-size:1.5rem"></i>
+              <h5 class="fw-bold mb-0">৩৯</h5>
+              <small class="text-muted">সর্বশেষ জিপিএ-৫</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 12. NEW IDEA: INSTANT RESULT TERMINAL + ONLINE ADMISSION DESK ===== -->
+  <section class="py-5 py-lg-6 bg-ivory border-top border-bottom" id="admission-desk">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">ডিজিটাল সেবা কেন্দ্র</span>
+        <h2 class="section-heading">তাৎক্ষণিক ফলাফল ও <span class="text-emerald">অনলাইন ভর্তি আবেদন</span></h2>
+        <p class="text-muted col-lg-6 mx-auto">রোল নম্বর দিয়ে ডিজিটাল মার্কশিট যাচাই করুন অথবা ২০২৭ শিক্ষাবর্ষের ভর্তির জন্য প্রাক-নিবন্ধন সম্পন্ন করুন।</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <!-- Left 5-Col Dark Result Terminal -->
+        <div class="col-lg-5">
+          <div class="result-console-card p-4 p-lg-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="badge rounded-pill bg-warning text-dark fw-bold px-3 py-1">EMIS ফলাফল টার্মিনাল</span>
+                <span class="small text-white-50 font-monospace">নমুনা: 101, 102, 103</span>
+              </div>
+              <h4 class="fw-bold text-white mb-2">তাৎক্ষণিক ফলাফল যাচাই</h4>
+              <p class="small text-white-50 mb-4">দাখিল ও আলিম অভ্যন্তরীণ পরীক্ষার ফলাফল দেখতে নিচে রোল নম্বর লিখুন।</p>
+
+              <div class="input-group mb-3">
+                <input type="text" id="v3ResultRoll" class="form-control rounded-start-pill px-3" placeholder="রোল নম্বর লিখুন (যেমন: 101)" />
+                <button type="button" id="btnV3ResultCheck" class="btn btn-gold rounded-end-pill px-4">যাচাই করুন</button>
+              </div>
+            </div>
+
+            <div id="v3ResultOutput" class="p-3 rounded-4 bg-white bg-opacity-10 border border-white border-opacity-15 small text-white-50">
+              ফলাফল দেখতে রোল নম্বর <strong>101</strong>, <strong>102</strong>, অথবা <strong>103</strong> লিখে "যাচাই করুন" বাটনে ক্লিক করুন।
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 7-Col Admission Form -->
+        <div class="col-lg-7">
+          <div class="bg-white rounded-4 p-4 p-lg-5 shadow-sm border h-100">
+            <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
+              <h4 class="fw-bold mb-0">অনলাইন ভর্তি প্রাক-নিবন্ধন ফরম</h4>
+              <span class="badge rounded-pill bg-emerald-subtle px-3 py-1 fw-semibold">সেশন ২০২৭</span>
+            </div>
+            <form id="admissionInquiryForm">
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label class="form-label small fw-bold">শিক্ষার্থীর পূর্ণ নাম *</label>
+                  <input required type="text" class="form-control rounded-3 bg-ivory" placeholder="যেমন: মোঃ আব্দুল্লাহ" />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-bold">আবেদনের শ্রেণি *</label>
+                  <select class="form-select rounded-3 bg-ivory">
+                    <option>ইবতেদায়ী ১ম – ৫ম</option>
+                    <option>দাখিল ৬ষ্ঠ শ্রেণি</option>
+                    <option>দাখিল ৭ম – ৮ম শ্রেণি</option>
+                    <option>দাখিল ৯ম (বিজ্ঞান / সাধারণ)</option>
+                    <option>আলিম ১ম বর্ষ</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-bold">অভিভাবকের নাম *</label>
+                  <input required type="text" class="form-control rounded-3 bg-ivory" placeholder="পিতা বা মাতার নাম" />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-bold">অভিভাবকের মোবাইল *</label>
+                  <input required type="tel" class="form-control rounded-3 bg-ivory" placeholder="017XXXXXXXX" />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-emerald btn-lg rounded-pill px-4">
+                <i class="bi bi-send-check me-2"></i>আবেদন জমা দিন
+              </button>
+              <div id="admissionAlert" class="alert alert-success mt-3 py-2 small d-none"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 13. TESTIMONIALS CAROUSEL ===== -->
+  <section class="py-5 py-lg-6" id="testimonials">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">অভিভাবক ও প্রাক্তন শিক্ষার্থী</span>
+        <h2 class="section-heading">আমাদের <span class="text-emerald">সফল শিক্ষার্থীদের কণ্ঠস্বর</span></h2>
+      </div>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="testimonial-card text-center p-5 bg-white shadow-sm">
+                  <div class="mb-3 text-warning">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="fs-5 text-muted fst-italic mb-4">"নূরুল উলূম একাডেমি আমার জীবন গড়ে দিয়েছে। কুরআন ও আরবির পাশাপাশি বিজ্ঞান ও কম্পিউটার ল্যাবের হাতে-কলমে শিক্ষা আমাকে ঢাকা বিশ্ববিদ্যালয়ে ভর্তিতে সহায়তা করেছে।"</p>
+                  <img src="../assets/images/principal.jpg" alt="তারিকুল ইসলাম" class="rounded-circle mb-2 object-fit-cover" width="64" height="64" />
+                  <h6 class="fw-bold mb-0">তারিকুল ইসলাম</h6>
+                  <small class="text-muted">আলিম ব্যাচ ২০২২ (জিপিএ-৫.০০)</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="testimonial-card text-center p-5 bg-white shadow-sm">
+                  <div class="mb-3 text-warning">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="fs-5 text-muted fst-italic mb-4">"অভিভাবক হিসেবে আমি প্রতিষ্ঠানের শৃঙ্খলা, সিসিটিভি নিরাপত্তা এবং ডিজিটাল নোটিশ ও উপবৃত্তি স্বচ্ছতায় অত্যন্ত সন্তুষ্ট।"</p>
+                  <img src="../assets/images/female-teacher.jpg" alt="হোসনে আরা বেগম" class="rounded-circle mb-2 object-fit-cover" width="64" height="64" />
+                  <h6 class="fw-bold mb-0">হোসনে আরা বেগম</h6>
+                  <small class="text-muted">অভিভাবক প্রতিনিধি, দাখিল ৯ম শ্রেণি</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-indicators position-relative mt-4">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active bg-dark" aria-current="true"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" class="bg-dark"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 14. FULL-WIDTH CTA BANNER ===== -->
+  <section class="cta-section py-5 py-lg-6 text-white">
+    <div class="container text-center">
+      <span class="badge rounded-pill bg-warning text-dark fw-bold mb-3 px-3 py-2">ভর্তি চলছে · ২০২৭ শিক্ষাবর্ষ</span>
+      <h2 class="display-5 fw-bold mb-3">আপনার সন্তানের আলোকিত ভবিষ্যৎ শুরু হোক এখান থেকেই</h2>
+      <p class="lead mb-4 opacity-90 col-lg-7 mx-auto">নৈতিক শিক্ষা ও আধুনিক বিজ্ঞানের অনন্য সমন্বয়ে গড়ে ওঠা নিরাপদ ক্যাম্পাস।</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="#admission-desk" class="btn btn-gold btn-lg rounded-pill px-5">এখনই আবেদন করুন</a>
+        <a href="#notices" class="btn btn-outline-light btn-lg rounded-pill px-5">সর্বশেষ নোটিশ দেখুন</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 15. EXECUTIVE FOOTER ===== -->
+  <footer class="footer-section pt-5 pb-4 text-white">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <a class="d-flex align-items-center gap-2 text-decoration-none text-white mb-3" href="#home">
+            <span class="brand-crest">
+              <svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true">
+                <path d="M16 39 C22 35, 28 36, 32 40 C36 36, 42 35, 48 39 L48 47 C42 43, 36 44, 32 48 C28 44, 22 43, 16 47 Z" fill="#FFFFFF"/>
+                <path d="M32 13 L34.8 21.5 L43.5 21.5 L36.4 26.5 L39 35 L32 29.8 L25 35 L27.6 26.5 L20.5 21.5 L29.2 21.5 Z" fill="#FBBF24"/>
+              </svg>
+            </span>
+            <span class="fw-bold fs-4">নূর-ই-ইলম একাডেমি</span>
+          </a>
+          <p class="text-white-50 small lh-lg">১৯৭৫ সাল থেকে দ্বীনি ও আধুনিক বিজ্ঞান শিক্ষার আলোকবর্তিকা। বাংলাদেশ মাদরাসা শিক্ষা বোর্ড ও মাউশি অনুমোদিত।</p>
+          <span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning-subtle font-monospace px-3 py-2">EIIN: 105891 · Code: 18204 · MPO: 1904112203</span>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="text-warning fw-bold mb-3">দ্রুত লিংক</h6>
+          <ul class="list-unstyled footer-links small">
+            <li><a href="#home">হোম</a></li>
+            <li><a href="#about">পরিচিতি</a></li>
+            <li><a href="#speeches">নেতৃত্বের বাণী</a></li>
+            <li><a href="#notices">নোটিশ বোর্ড</a></li>
+            <li><a href="#faculty">শিক্ষকমণ্ডলী</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="text-warning fw-bold mb-3">একাডেমিক</h6>
+          <ul class="list-unstyled footer-links small">
+            <li><a href="#programs">ইবতেদায়ী বিভাগ</a></li>
+            <li><a href="#programs">দাখিল (সাধারণ ও বিজ্ঞান)</a></li>
+            <li><a href="#programs">আলিম ও আইসিটি</a></li>
+            <li><a href="#class-list">শ্রেণি সময়সূচি</a></li>
+            <li><a href="#admission-desk">ফলাফল ও ভর্তি</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h6 class="text-warning fw-bold mb-3">যোগাযোগ ও তথ্য সেবা</h6>
+          <ul class="list-unstyled small text-white-50 lh-lg">
+            <li><i class="bi bi-geo-alt-fill text-warning me-2"></i>উপজেলা: সদর, জেলা: কুমিল্লা, বাংলাদেশ</li>
+            <li><i class="bi bi-telephone-fill text-warning me-2"></i>+৮৮০ ১৭১১-০০০১০১</li>
+            <li><i class="bi bi-envelope-fill text-warning me-2"></i>info@institution.edu.bd</li>
+            <li><i class="bi bi-shield-check text-warning me-2"></i>জরুরি সেবা: ৩৩৩ · ৯৯৯ · ১০৯ · ১০৬</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="border-secondary" />
+      <div class="d-flex flex-wrap justify-content-between align-items-center small text-white-50 gap-2">
+        <span>&copy; ২০২৬ নূরুল উলূম ডিজিটাল আলিম একাডেমি। সর্বস্বত্ব সংরক্ষিত।</span>
+        <span>ডিজিটাল বাংলাদেশ · মাউশি ও বিএমইবি নির্দেশিকা অনুসরণীয়</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notice Reader Modal -->
+  <div class="modal fade" id="noticeDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg overflow-hidden">
+        <div class="modal-header text-white border-0" style="background:#071A17;">
+          <h5 class="modal-title fw-bold fs-6" id="modalNoticeTitle">অফিসিয়াল নোটিশ</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="badge rounded-pill bg-emerald-subtle" id="modalNoticeBadge"></span>
+            <small class="text-muted" id="modalNoticeDate"></small>
+          </div>
+          <p class="mb-0 lh-lg text-dark" id="modalNoticeBody"></p>
+        </div>
+        <div class="modal-footer bg-ivory border-top">
+          <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">প্রিন্ট</button>
+          <button type="button" class="btn btn-emerald btn-sm rounded-pill px-3" data-bs-dismiss="modal">বন্ধ করুন</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Download Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="downloadToast" class="toast align-items-center text-bg-dark border-0 rounded-4" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body small"><i class="bi bi-check-circle-fill text-warning me-2"></i><span id="downloadToastMsg"></span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
